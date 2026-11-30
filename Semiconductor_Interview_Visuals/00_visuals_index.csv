@@ -1,0 +1,991 @@
+﻿question_no,question,level,visual_type,file_name
+13,What is crystal structure in semiconductors?,basic,illustration,q0013-what-is-crystal-structure-in-semiconductors.png
+14,What is energy band?,basic,illustration,q0014-what-is-energy-band.png
+21,What is doping?,basic,diagram,q0021-what-is-doping.png
+37,What is semiconductor fabrication?,basic,diagram,q0037-what-is-semiconductor-fabrication.png
+42,What is semiconductor memory?,basic,diagram,q0042-what-is-semiconductor-memory.png
+64,What is crystal lattice structure?,basic,illustration,q0064-what-is-crystal-lattice-structure.png
+65,What is energy in atomic structure?,basic,illustration,q0065-what-is-energy-in-atomic-structure.png
+68,What is energy band theory?,basic,illustration,q0068-what-is-energy-band-theory.png
+90,What is leakage current related to energy bands?,medium,illustration,q0090-what-is-leakage-current-related-to-energy-bands.png
+100,Why is doping done in semiconductors?,medium,diagram,q0100-why-is-doping-done-in-semiconductors.png
+106,How does pentavalent doping increase conductivity?,medium,illustration,q0106-how-does-pentavalent-doping-increase-conductivity.png
+108,What is donor atom?,basic,illustration,q0108-what-is-donor-atom.png
+109,What is donor energy level?,advanced,illustration,q0109-what-is-donor-energy-level.png
+113,How does trivalent doping increase conductivity?,medium,illustration,q0113-how-does-trivalent-doping-increase-conductivity.png
+120,Why does doping increase conductivity?,medium,diagram,q0120-why-does-doping-increase-conductivity.png
+121,What happens to resistance after doping?,medium,illustration,q0121-what-happens-to-resistance-after-doping.png
+135,Why is silicon preferred for doping applications?,medium,illustration,q0135-why-is-silicon-preferred-for-doping-applications.png
+140,Why is semiconductor doping one of the most important semiconductor processes?,medium,illustration,q0140-why-is-semiconductor-doping-one-of-the-most-important-semiconductor-pr.png
+142,How does current flow in semiconductors?,medium,illustration,q0142-how-does-current-flow-in-semiconductors.png
+157,What causes diffusion current in PN junction?,medium,illustration,q0157-what-causes-diffusion-current-in-pn-junction.png
+168,What is electric field in PN junction?,basic,illustration,q0168-what-is-electric-field-in-pn-junction.png
+169,What is depletion region?,basic,illustration,q0169-what-is-depletion-region.png
+170,Why is depletion region important?,medium,illustration,q0170-why-is-depletion-region-important.png
+172,What happens to diffusion at equilibrium in PN junction?,medium,illustration,q0172-what-happens-to-diffusion-at-equilibrium-in-pn-junction.png
+177,Why does temperature affect current flow?,medium,diagram,q0177-why-does-temperature-affect-current-flow.png
+181,What is a PN junction diode?,basic,illustration,q0181-what-is-a-pn-junction-diode.png
+182,Why is it called a PN junction diode?,medium,illustration,q0182-why-is-it-called-a-pn-junction-diode.png
+183,What are the terminals of a diode?,basic,diagram,q0183-what-are-the-terminals-of-a-diode.png
+184,What is the symbol of a diode?,basic,illustration,q0184-what-is-the-symbol-of-a-diode.png
+185,What is the main function of a diode?,basic,illustration,q0185-what-is-the-main-function-of-a-diode.png
+186,What is a PN junction?,basic,illustration,q0186-what-is-a-pn-junction.png
+188,What is depletion region?,basic,illustration,q0188-what-is-depletion-region.png
+189,Why is it called depletion region?,medium,illustration,q0189-why-is-it-called-depletion-region.png
+191,What is the barrier voltage of silicon diode?,basic,diagram,q0191-what-is-the-barrier-voltage-of-silicon-diode.png
+192,What is the barrier voltage of germanium diode?,basic,diagram,q0192-what-is-the-barrier-voltage-of-germanium-diode.png
+194,What is equilibrium condition in PN junction?,basic,illustration,q0194-what-is-equilibrium-condition-in-pn-junction.png
+195,What is forward bias in diode?,basic,illustration,q0195-what-is-forward-bias-in-diode.png
+196,What happens to depletion region during forward bias?,medium,illustration,q0196-what-happens-to-depletion-region-during-forward-bias.png
+197,Why does current flow during forward bias?,medium,illustration,q0197-why-does-current-flow-during-forward-bias.png
+198,What is reverse bias in diode?,basic,illustration,q0198-what-is-reverse-bias-in-diode.png
+199,What happens to depletion region during reverse bias?,medium,illustration,q0199-what-happens-to-depletion-region-during-reverse-bias.png
+200,Why does diode block current in reverse bias?,medium,diagram,q0200-why-does-diode-block-current-in-reverse-bias.png
+203,What is diode breakdown?,medium,illustration,q0203-what-is-diode-breakdown.png
+204,What are the types of diode breakdown?,medium,diagram,q0204-what-are-the-types-of-diode-breakdown.png
+209,What is knee voltage in diode?,basic,illustration,q0209-what-is-knee-voltage-in-diode.png
+210,What is diode current equation?,advanced,illustration,q0210-what-is-diode-current-equation.png
+211,What is static resistance of diode?,basic,illustration,q0211-what-is-static-resistance-of-diode.png
+212,What is dynamic resistance of diode?,medium,illustration,q0212-what-is-dynamic-resistance-of-diode.png
+213,What is ideal diode?,basic,illustration,q0213-what-is-ideal-diode.png
+214,What is practical diode?,basic,illustration,q0214-what-is-practical-diode.png
+215,Difference between ideal diode and practical diode?,medium,illustration,q0215-difference-between-ideal-diode-and-practical-diode.png
+216,Why is silicon diode preferred over germanium diode?,medium,diagram,q0216-why-is-silicon-diode-preferred-over-germanium-diode.png
+217,What is diode capacitance?,advanced,diagram,q0217-what-is-diode-capacitance.png
+220,What is switching in diodes?,basic,illustration,q0220-what-is-switching-in-diodes.png
+223,What causes diode heating?,medium,diagram,q0223-what-causes-diode-heating.png
+224,What is diode power dissipation?,basic,illustration,q0224-what-is-diode-power-dissipation.png
+225,What happens if diode overheats?,medium,diagram,q0225-what-happens-if-diode-overheats.png
+226,What are common diode applications?,basic,diagram,q0226-what-are-common-diode-applications.png
+228,What is a rectifier diode?,basic,illustration,q0228-what-is-a-rectifier-diode.png
+229,What is a switching diode?,medium,illustration,q0229-what-is-a-switching-diode.png
+230,What is diode clipping?,basic,illustration,q0230-what-is-diode-clipping.png
+231,What is diode clamping?,basic,illustration,q0231-what-is-diode-clamping.png
+232,What is diode testing using multimeter?,basic,illustration,q0232-what-is-diode-testing-using-multimeter.png
+233,How do you identify faulty diode?,medium,illustration,q0233-how-do-you-identify-faulty-diode.png
+234,What is shorted diode?,basic,diagram,q0234-what-is-shorted-diode.png
+235,What is open diode?,basic,illustration,q0235-what-is-open-diode.png
+236,Why does diode fail?,medium,diagram,q0236-why-does-diode-fail.png
+237,What is thermal runaway in diodes?,advanced,diagram,q0237-what-is-thermal-runaway-in-diodes.png
+238,What is diode efficiency?,medium,diagram,q0238-what-is-diode-efficiency.png
+239,What is ripple factor in rectifiers?,medium,illustration,q0239-what-is-ripple-factor-in-rectifiers.png
+240,What is diode load line analysis?,advanced,illustration,q0240-what-is-diode-load-line-analysis.png
+241,What is biasing in semiconductor devices?,basic,illustration,q0241-what-is-biasing-in-semiconductor-devices.png
+243,Why are PN junction diodes important?,medium,illustration,q0243-why-are-pn-junction-diodes-important.png
+244,What is diode polarity?,basic,illustration,q0244-what-is-diode-polarity.png
+245,What is the color band on diode?,basic,illustration,q0245-what-is-the-color-band-on-diode.png
+246,What is semiconductor junction temperature?,medium,illustration,q0246-what-is-semiconductor-junction-temperature.png
+247,Why is junction temperature important?,medium,illustration,q0247-why-is-junction-temperature-important.png
+248,What is thermal resistance in diode?,medium,illustration,q0248-what-is-thermal-resistance-in-diode.png
+249,What is diode packaging?,basic,illustration,q0249-what-is-diode-packaging.png
+250,Why is PN junction diode one of the most important semiconductor devices?,medium,illustration,q0250-why-is-pn-junction-diode-one-of-the-most-important-semiconductor-devic.png
+251,What is a special diode?,basic,diagram,q0251-what-is-a-special-diode.png
+252,What is a Zener diode?,basic,illustration,q0252-what-is-a-zener-diode.png
+253,Why is Zener diode heavily doped?,advanced,diagram,q0253-why-is-zener-diode-heavily-doped.png
+256,What is the main application of Zener diode?,basic,diagram,q0256-what-is-the-main-application-of-zener-diode.png
+257,How does Zener diode regulate voltage?,advanced,illustration,q0257-how-does-zener-diode-regulate-voltage.png
+258,What is a voltage regulator?,basic,diagram,q0258-what-is-a-voltage-regulator.png
+259,What is Zener diode power rating?,basic,illustration,q0259-what-is-zener-diode-power-rating.png
+262,How does LED work?,medium,illustration,q0262-how-does-led-work.png
+268,What is photodiode?,basic,diagram,q0268-what-is-photodiode.png
+269,How does photodiode work?,medium,illustration,q0269-how-does-photodiode-work.png
+270,Why is photodiode operated in reverse bias?,medium,illustration,q0270-why-is-photodiode-operated-in-reverse-bias.png
+271,What are applications of photodiodes?,medium,diagram,q0271-what-are-applications-of-photodiodes.png
+272,What is dark current in photodiode?,basic,illustration,q0272-what-is-dark-current-in-photodiode.png
+273,What is Schottky diode?,basic,illustration,q0273-what-is-schottky-diode.png
+274,What are advantages of Schottky diode?,basic,diagram,q0274-what-are-advantages-of-schottky-diode.png
+275,What is forward voltage drop of Schottky diode?,basic,illustration,q0275-what-is-forward-voltage-drop-of-schottky-diode.png
+276,Why are Schottky diodes used in SMPS?,medium,diagram,q0276-why-are-schottky-diodes-used-in-smps.png
+277,What is reverse leakage current in Schottky diode?,basic,illustration,q0277-what-is-reverse-leakage-current-in-schottky-diode.png
+278,What is Varactor diode?,basic,illustration,q0278-what-is-varactor-diode.png
+279,How does Varactor diode work?,medium,illustration,q0279-how-does-varactor-diode-work.png
+280,What are applications of Varactor diode?,medium,diagram,q0280-what-are-applications-of-varactor-diode.png
+281,What is junction capacitance?,basic,illustration,q0281-what-is-junction-capacitance.png
+282,Why does junction capacitance change in Varactor diode?,advanced,illustration,q0282-why-does-junction-capacitance-change-in-varactor-diode.png
+283,What is TVS diode?,basic,illustration,q0283-what-is-tvs-diode.png
+284,What is the function of TVS diode?,basic,illustration,q0284-what-is-the-function-of-tvs-diode.png
+286,Why are TVS diodes important?,medium,illustration,q0286-why-are-tvs-diodes-important.png
+287,What is avalanche diode?,basic,illustration,q0287-what-is-avalanche-diode.png
+288,What is laser diode?,basic,illustration,q0288-what-is-laser-diode.png
+289,What is PIN diode?,basic,diagram,q0289-what-is-pin-diode.png
+290,Why are PIN diodes useful in RF applications?,medium,diagram,q0290-why-are-pin-diodes-useful-in-rf-applications.png
+291,What is tunnel diode?,medium,illustration,q0291-what-is-tunnel-diode.png
+293,What are applications of tunnel diode?,medium,illustration,q0293-what-are-applications-of-tunnel-diode.png
+295,How does solar cell work?,medium,illustration,q0295-how-does-solar-cell-work.png
+299,What is phototransistor?,basic,illustration,q0299-what-is-phototransistor.png
+300,Why are special diodes important in electronics?,medium,diagram,q0300-why-are-special-diodes-important-in-electronics.png
+301,What is a rectifier?,basic,illustration,q0301-what-is-a-rectifier.png
+302,Why are rectifiers important?,medium,illustration,q0302-why-are-rectifiers-important.png
+303,What are the types of rectifiers?,basic,illustration,q0303-what-are-the-types-of-rectifiers.png
+304,What is a half-wave rectifier?,basic,illustration,q0304-what-is-a-half-wave-rectifier.png
+305,How does half-wave rectifier work?,medium,illustration,q0305-how-does-half-wave-rectifier-work.png
+306,What are the disadvantages of half-wave rectifier?,medium,illustration,q0306-what-are-the-disadvantages-of-half-wave-rectifier.png
+307,What is a full-wave rectifier?,basic,illustration,q0307-what-is-a-full-wave-rectifier.png
+308,What are the types of full-wave rectifiers?,medium,illustration,q0308-what-are-the-types-of-full-wave-rectifiers.png
+309,What is a center-tapped full-wave rectifier?,basic,illustration,q0309-what-is-a-center-tapped-full-wave-rectifier.png
+310,What is a bridge rectifier?,basic,illustration,q0310-what-is-a-bridge-rectifier.png
+311,Why is bridge rectifier widely used?,medium,illustration,q0311-why-is-bridge-rectifier-widely-used.png
+312,What is ripple in rectifiers?,basic,illustration,q0312-what-is-ripple-in-rectifiers.png
+314,Why is filtering required after rectification?,medium,illustration,q0314-why-is-filtering-required-after-rectification.png
+315,What is rectifier efficiency?,basic,illustration,q0315-what-is-rectifier-efficiency.png
+316,Which rectifier has highest efficiency?,basic,illustration,q0316-which-rectifier-has-highest-efficiency.png
+317,What is Peak Inverse Voltage (PIV) in rectifiers?,basic,illustration,q0317-what-is-peak-inverse-voltage-piv-in-rectifiers.png
+318,Why is PIV important in rectifier design?,advanced,illustration,q0318-why-is-piv-important-in-rectifier-design.png
+319,What is filter circuit?,basic,illustration,q0319-what-is-filter-circuit.png
+320,What are the types of filters?,basic,illustration,q0320-what-are-the-types-of-filters.png
+321,How does capacitor filter work?,medium,illustration,q0321-how-does-capacitor-filter-work.png
+322,What is clipping circuit?,basic,illustration,q0322-what-is-clipping-circuit.png
+323,Why are clippers used?,medium,illustration,q0323-why-are-clippers-used.png
+324,What are the types of clippers?,basic,illustration,q0324-what-are-the-types-of-clippers.png
+325,What is positive clipper?,basic,illustration,q0325-what-is-positive-clipper.png
+326,What is negative clipper?,basic,illustration,q0326-what-is-negative-clipper.png
+327,What is biased clipper?,basic,illustration,q0327-what-is-biased-clipper.png
+328,What is clamping circuit?,basic,illustration,q0328-what-is-clamping-circuit.png
+329,Why are clampers used?,basic,illustration,q0329-why-are-clampers-used.png
+330,What are the types of clampers?,basic,illustration,q0330-what-are-the-types-of-clampers.png
+331,What is positive clamper?,basic,illustration,q0331-what-is-positive-clamper.png
+332,What is negative clamper?,basic,illustration,q0332-what-is-negative-clamper.png
+333,Difference between clipper and clamper?,medium,illustration,q0333-difference-between-clipper-and-clamper.png
+334,What is diode limiter circuit?,basic,illustration,q0334-what-is-diode-limiter-circuit.png
+335,"Why are rectifiers, clippers, and clampers important in electronics?",medium,illustration,q0335-why-are-rectifiers-clippers-and-clampers-important-in-electronics.png
+336,What is a Bipolar Junction Transistor (BJT)?,basic,diagram,q0336-what-is-a-bipolar-junction-transistor-bjt.png
+337,Why is it called Bipolar transistor?,medium,diagram,q0337-why-is-it-called-bipolar-transistor.png
+338,What are the terminals of a BJT?,basic,illustration,q0338-what-are-the-terminals-of-a-bjt.png
+339,What are the types of BJTs?,basic,illustration,q0339-what-are-the-types-of-bjts.png
+340,What is NPN transistor?,basic,illustration,q0340-what-is-npn-transistor.png
+341,What is PNP transistor?,basic,illustration,q0341-what-is-pnp-transistor.png
+342,What is the function of emitter in BJT?,basic,diagram,q0342-what-is-the-function-of-emitter-in-bjt.png
+343,What is the function of base in BJT?,basic,diagram,q0343-what-is-the-function-of-base-in-bjt.png
+344,What is the function of collector in BJT?,basic,diagram,q0344-what-is-the-function-of-collector-in-bjt.png
+345,Why is base region thin in BJT?,medium,illustration,q0345-why-is-base-region-thin-in-bjt.png
+346,What is transistor biasing?,basic,illustration,q0346-what-is-transistor-biasing.png
+347,What are the operating regions of BJT?,basic,illustration,q0347-what-are-the-operating-regions-of-bjt.png
+351,What is transistor switching?,basic,illustration,q0351-what-is-transistor-switching.png
+352,Why are BJTs used as switches?,medium,illustration,q0352-why-are-bjts-used-as-switches.png
+353,What is transistor amplification?,basic,diagram,q0353-what-is-transistor-amplification.png
+354,How does transistor amplify signals?,medium,illustration,q0354-how-does-transistor-amplify-signals.png
+355,What is transistor current gain?,basic,illustration,q0355-what-is-transistor-current-gain.png
+356,What is alpha (α) in transistor?,basic,illustration,q0356-what-is-alpha-in-transistor.png
+357,What is beta (β) in transistor?,basic,illustration,q0357-what-is-beta-in-transistor.png
+358,What is transistor leakage current?,advanced,illustration,q0358-what-is-transistor-leakage-current.png
+364,What is transistor input resistance?,medium,diagram,q0364-what-is-transistor-input-resistance.png
+365,What is transistor output resistance?,medium,diagram,q0365-what-is-transistor-output-resistance.png
+366,What is transistor power dissipation?,advanced,illustration,q0366-what-is-transistor-power-dissipation.png
+367,What is VCE in transistor?,medium,illustration,q0367-what-is-vce-in-transistor.png
+368,What is transistor load line?,medium,illustration,q0368-what-is-transistor-load-line.png
+369,What is Q-point in transistor?,medium,illustration,q0369-what-is-q-point-in-transistor.png
+371,What is transistor saturation voltage?,medium,illustration,q0371-what-is-transistor-saturation-voltage.png
+372,What is transistor cutoff voltage?,medium,illustration,q0372-what-is-transistor-cutoff-voltage.png
+373,What is thermal runaway in BJT?,advanced,diagram,q0373-what-is-thermal-runaway-in-bjt.png
+374,Why are BJTs temperature sensitive?,medium,illustration,q0374-why-are-bjts-temperature-sensitive.png
+375,What is transistor bias stabilization?,advanced,illustration,q0375-what-is-transistor-bias-stabilization.png
+376,What is fixed bias circuit?,medium,illustration,q0376-what-is-fixed-bias-circuit.png
+377,What is voltage divider bias?,medium,illustration,q0377-what-is-voltage-divider-bias.png
+378,What is transistor switching speed?,advanced,illustration,q0378-what-is-transistor-switching-speed.png
+379,What are transistor switching times?,advanced,illustration,q0379-what-are-transistor-switching-times.png
+380,What is transistor frequency response?,advanced,illustration,q0380-what-is-transistor-frequency-response.png
+381,What is cutoff frequency in transistor?,advanced,illustration,q0381-what-is-cutoff-frequency-in-transistor.png
+382,What is transistor noise?,advanced,illustration,q0382-what-is-transistor-noise.png
+383,What causes transistor failure?,advanced,diagram,q0383-what-causes-transistor-failure.png
+384,What is transistor breakdown?,advanced,illustration,q0384-what-is-transistor-breakdown.png
+385,What is transistor safe operating area (SOA)?,advanced,illustration,q0385-what-is-transistor-safe-operating-area-soa.png
+386,What is Darlington transistor?,basic,illustration,q0386-what-is-darlington-transistor.png
+387,What are applications of Darlington transistor?,medium,diagram,q0387-what-are-applications-of-darlington-transistor.png
+388,What is phototransistor?,basic,illustration,q0388-what-is-phototransistor.png
+389,What is transistor as amplifier?,medium,illustration,q0389-what-is-transistor-as-amplifier.png
+390,What is transistor as switch?,medium,illustration,q0390-what-is-transistor-as-switch.png
+391,Why are BJTs used in amplifiers?,medium,illustration,q0391-why-are-bjts-used-in-amplifiers.png
+392,What are applications of BJTs?,basic,diagram,q0392-what-are-applications-of-bjts.png
+393,What is transistor testing using multimeter?,medium,illustration,q0393-what-is-transistor-testing-using-multimeter.png
+394,How do you identify faulty transistor?,medium,illustration,q0394-how-do-you-identify-faulty-transistor.png
+395,What is transistor gain reduction?,medium,illustration,q0395-what-is-transistor-gain-reduction.png
+396,Why does transistor heat during operation?,advanced,illustration,q0396-why-does-transistor-heat-during-operation.png
+397,What is heat sink in transistor circuits?,medium,illustration,q0397-what-is-heat-sink-in-transistor-circuits.png
+399,What is power transistor?,basic,diagram,q0399-what-is-power-transistor.png
+400,Why is BJT one of the most important semiconductor devices?,basic,diagram,q0400-why-is-bjt-one-of-the-most-important-semiconductor-devices.png
+401,What is a MOSFET?,basic,illustration,q0401-what-is-a-mosfet.png
+402,Why is MOSFET called field effect transistor?,medium,illustration,q0402-why-is-mosfet-called-field-effect-transistor.png
+403,What are the terminals of MOSFET?,basic,illustration,q0403-what-are-the-terminals-of-mosfet.png
+404,What is the function of gate terminal?,basic,illustration,q0404-what-is-the-function-of-gate-terminal.png
+407,What are the types of MOSFETs?,basic,illustration,q0407-what-are-the-types-of-mosfets.png
+408,What is N-channel MOSFET?,basic,illustration,q0408-what-is-n-channel-mosfet.png
+409,What is P-channel MOSFET?,basic,illustration,q0409-what-is-p-channel-mosfet.png
+410,What are enhancement MOSFETs?,basic,illustration,q0410-what-are-enhancement-mosfets.png
+411,What are depletion MOSFETs?,basic,illustration,q0411-what-are-depletion-mosfets.png
+412,Which MOSFET type is commonly used?,basic,illustration,q0412-which-mosfet-type-is-commonly-used.png
+413,What is MOSFET channel?,basic,diagram,q0413-what-is-mosfet-channel.png
+414,What is gate oxide layer?,basic,illustration,q0414-what-is-gate-oxide-layer.png
+415,Why is gate insulated in MOSFET?,medium,diagram,q0415-why-is-gate-insulated-in-mosfet.png
+416,What is threshold voltage in MOSFET?,basic,illustration,q0416-what-is-threshold-voltage-in-mosfet.png
+417,What happens when gate voltage exceeds threshold voltage?,medium,illustration,q0417-what-happens-when-gate-voltage-exceeds-threshold-voltage.png
+418,What is gate-source voltage (VGS)?,basic,illustration,q0418-what-is-gate-source-voltage-vgs.png
+421,Why are MOSFETs voltage-controlled devices?,medium,illustration,q0421-why-are-mosfets-voltage-controlled-devices.png
+422,What are the operating regions of MOSFET?,basic,illustration,q0422-what-are-the-operating-regions-of-mosfet.png
+423,What is cutoff region in MOSFET?,basic,illustration,q0423-what-is-cutoff-region-in-mosfet.png
+424,What is linear region in MOSFET?,basic,illustration,q0424-what-is-linear-region-in-mosfet.png
+425,What is saturation region in MOSFET?,basic,illustration,q0425-what-is-saturation-region-in-mosfet.png
+426,What is MOSFET switching?,medium,illustration,q0426-what-is-mosfet-switching.png
+427,Why are MOSFETs widely used in switching applications?,medium,illustration,q0427-why-are-mosfets-widely-used-in-switching-applications.png
+428,What is ON resistance in MOSFET?,advanced,illustration,q0428-what-is-on-resistance-in-mosfet.png
+430,What is MOSFET power dissipation?,advanced,illustration,q0430-what-is-mosfet-power-dissipation.png
+431,Why does MOSFET heat during operation?,advanced,diagram,q0431-why-does-mosfet-heat-during-operation.png
+432,What is body diode in MOSFET?,medium,illustration,q0432-what-is-body-diode-in-mosfet.png
+433,Why is body diode important?,medium,illustration,q0433-why-is-body-diode-important.png
+434,What is MOSFET gate capacitance?,advanced,illustration,q0434-what-is-mosfet-gate-capacitance.png
+435,Why is gate charging important?,advanced,illustration,q0435-why-is-gate-charging-important.png
+436,What is MOSFET switching loss?,advanced,illustration,q0436-what-is-mosfet-switching-loss.png
+437,What is conduction loss in MOSFET?,advanced,diagram,q0437-what-is-conduction-loss-in-mosfet.png
+438,What is gate driver circuit?,advanced,diagram,q0438-what-is-gate-driver-circuit.png
+439,Why are gate drivers important?,advanced,diagram,q0439-why-are-gate-drivers-important.png
+440,What is MOSFET safe operating area (SOA)?,advanced,illustration,q0440-what-is-mosfet-safe-operating-area-soa.png
+441,What is MOSFET breakdown?,advanced,illustration,q0441-what-is-mosfet-breakdown.png
+442,What is avalanche breakdown in MOSFET?,advanced,illustration,q0442-what-is-avalanche-breakdown-in-mosfet.png
+443,What is MOSFET thermal runaway?,advanced,diagram,q0443-what-is-mosfet-thermal-runaway.png
+444,What is heat sink in MOSFET circuits?,medium,illustration,q0444-what-is-heat-sink-in-mosfet-circuits.png
+445,Why are heat sinks important in power MOSFETs?,advanced,illustration,q0445-why-are-heat-sinks-important-in-power-mosfets.png
+446,What are applications of MOSFETs?,medium,illustration,q0446-what-are-applications-of-mosfets.png
+447,What is MOSFET as amplifier?,medium,illustration,q0447-what-is-mosfet-as-amplifier.png
+448,What is MOSFET as switch?,medium,illustration,q0448-what-is-mosfet-as-switch.png
+449,Difference between BJT and MOSFET?,medium,diagram,q0449-difference-between-bjt-and-mosfet.png
+450,Why are MOSFETs preferred over BJTs in power electronics?,advanced,diagram,q0450-why-are-mosfets-preferred-over-bjts-in-power-electronics.png
+453,What is MOSFET transconductance?,advanced,illustration,q0453-what-is-mosfet-transconductance.png
+454,What is pinch-off in MOSFET?,advanced,illustration,q0454-what-is-pinch-off-in-mosfet.png
+455,What is MOSFET leakage current?,advanced,diagram,q0455-what-is-mosfet-leakage-current.png
+456,What causes MOSFET failure?,advanced,illustration,q0456-what-causes-mosfet-failure.png
+457,Why are MOSFETs sensitive to ESD?,advanced,illustration,q0457-why-are-mosfets-sensitive-to-esd.png
+458,What precautions are important while handling MOSFETs?,medium,illustration,q0458-what-precautions-are-important-while-handling-mosfets.png
+459,How do you test MOSFET using multimeter?,medium,diagram,q0459-how-do-you-test-mosfet-using-multimeter.png
+460,Why is MOSFET one of the most important semiconductor devices?,basic,diagram,q0460-why-is-mosfet-one-of-the-most-important-semiconductor-devices.png
+461,What is a JFET?,basic,illustration,q0461-what-is-a-jfet.png
+462,Why is JFET called field effect transistor?,basic,illustration,q0462-why-is-jfet-called-field-effect-transistor.png
+463,What are the terminals of JFET?,basic,illustration,q0463-what-are-the-terminals-of-jfet.png
+464,What are the types of JFET?,basic,illustration,q0464-what-are-the-types-of-jfet.png
+465,What is N-channel JFET?,basic,illustration,q0465-what-is-n-channel-jfet.png
+466,What is P-channel JFET?,basic,illustration,q0466-what-is-p-channel-jfet.png
+467,How does JFET work?,medium,diagram,q0467-how-does-jfet-work.png
+468,Why is gate reverse biased in JFET?,advanced,illustration,q0468-why-is-gate-reverse-biased-in-jfet.png
+469,What is pinch-off voltage in JFET?,advanced,illustration,q0469-what-is-pinch-off-voltage-in-jfet.png
+470,What is drain current in JFET?,basic,diagram,q0470-what-is-drain-current-in-jfet.png
+471,What is JFET input impedance?,basic,illustration,q0471-what-is-jfet-input-impedance.png
+472,Why are JFETs called unipolar devices?,medium,diagram,q0472-why-are-jfets-called-unipolar-devices.png
+473,What are applications of JFET?,medium,diagram,q0473-what-are-applications-of-jfet.png
+474,What are advantages of JFET?,medium,illustration,q0474-what-are-advantages-of-jfet.png
+475,What are disadvantages of JFET?,medium,diagram,q0475-what-are-disadvantages-of-jfet.png
+476,What is UJT?,basic,illustration,q0476-what-is-ujt.png
+477,Why is it called unijunction transistor?,basic,illustration,q0477-why-is-it-called-unijunction-transistor.png
+478,What are the terminals of UJT?,basic,illustration,q0478-what-are-the-terminals-of-ujt.png
+479,What is the main application of UJT?,basic,diagram,q0479-what-is-the-main-application-of-ujt.png
+480,What is intrinsic stand-off ratio in UJT?,advanced,illustration,q0480-what-is-intrinsic-stand-off-ratio-in-ujt.png
+481,What is relaxation oscillator using UJT?,medium,illustration,q0481-what-is-relaxation-oscillator-using-ujt.png
+482,Why is UJT used in triggering circuits?,medium,illustration,q0482-why-is-ujt-used-in-triggering-circuits.png
+483,What is negative resistance characteristic in UJT?,advanced,illustration,q0483-what-is-negative-resistance-characteristic-in-ujt.png
+484,What is IGBT?,basic,diagram,q0484-what-is-igbt.png
+485,Why is IGBT widely used in power electronics?,medium,illustration,q0485-why-is-igbt-widely-used-in-power-electronics.png
+486,What are the terminals of IGBT?,basic,illustration,q0486-what-are-the-terminals-of-igbt.png
+487,How does IGBT work?,medium,diagram,q0487-how-does-igbt-work.png
+488,What are the advantages of IGBT?,medium,illustration,q0488-what-are-the-advantages-of-igbt.png
+489,What are disadvantages of IGBT?,medium,illustration,q0489-what-are-disadvantages-of-igbt.png
+490,Difference between MOSFET and IGBT?,advanced,diagram,q0490-difference-between-mosfet-and-igbt.png
+491,Where are IGBTs mainly used?,medium,illustration,q0491-where-are-igbts-mainly-used.png
+492,Why are IGBTs important in EVs?,medium,diagram,q0492-why-are-igbts-important-in-evs.png
+493,What is gate driver in IGBT circuits?,advanced,diagram,q0493-what-is-gate-driver-in-igbt-circuits.png
+494,Why is gate driving important in IGBT?,advanced,diagram,q0494-why-is-gate-driving-important-in-igbt.png
+495,What is IGBT switching loss?,advanced,illustration,q0495-what-is-igbt-switching-loss.png
+496,What is IGBT conduction loss?,advanced,diagram,q0496-what-is-igbt-conduction-loss.png
+497,What causes IGBT heating?,medium,diagram,q0497-what-causes-igbt-heating.png
+498,Why are heat sinks used with IGBT?,advanced,illustration,q0498-why-are-heat-sinks-used-with-igbt.png
+499,What is thermal runaway in IGBT?,advanced,diagram,q0499-what-is-thermal-runaway-in-igbt.png
+500,What is IGBT safe operating area (SOA)?,advanced,illustration,q0500-what-is-igbt-safe-operating-area-soa.png
+501,What is latch-up in IGBT?,advanced,illustration,q0501-what-is-latch-up-in-igbt.png
+502,What causes IGBT failure?,advanced,illustration,q0502-what-causes-igbt-failure.png
+503,What is desaturation protection in IGBT?,advanced,diagram,q0503-what-is-desaturation-protection-in-igbt.png
+504,What is freewheeling diode in IGBT circuits?,advanced,illustration,q0504-what-is-freewheeling-diode-in-igbt-circuits.png
+505,Why are freewheeling diodes important?,advanced,illustration,q0505-why-are-freewheeling-diodes-important.png
+506,What is IGBT switching frequency?,advanced,diagram,q0506-what-is-igbt-switching-frequency.png
+507,Why are MOSFETs preferred at very high frequency?,advanced,illustration,q0507-why-are-mosfets-preferred-at-very-high-frequency.png
+508,Why are IGBTs preferred in high-power systems?,advanced,illustration,q0508-why-are-igbts-preferred-in-high-power-systems.png
+509,What is the difference between JFET and MOSFET?,medium,diagram,q0509-what-is-the-difference-between-jfet-and-mosfet.png
+510,Why are field effect transistors important?,medium,diagram,q0510-why-are-field-effect-transistors-important.png
+511,What is the role of IGBT in inverter circuits?,advanced,diagram,q0511-what-is-the-role-of-igbt-in-inverter-circuits.png
+512,What are applications of UJT relaxation oscillator?,medium,diagram,q0512-what-are-applications-of-ujt-relaxation-oscillator.png
+513,Why is JFET suitable for low-noise applications?,advanced,diagram,q0513-why-is-jfet-suitable-for-low-noise-applications.png
+514,What is transconductance in JFET?,advanced,illustration,q0514-what-is-transconductance-in-jfet.png
+515,Why are JFETs less common in modern digital electronics?,advanced,diagram,q0515-why-are-jfets-less-common-in-modern-digital-electronics.png
+516,What is SCR?,basic,illustration,q0516-what-is-scr.png
+517,Why is SCR called controlled rectifier?,basic,illustration,q0517-why-is-scr-called-controlled-rectifier.png
+518,What are the terminals of SCR?,basic,illustration,q0518-what-are-the-terminals-of-scr.png
+519,What is the basic structure of SCR?,basic,illustration,q0519-what-is-the-basic-structure-of-scr.png
+520,How does SCR work?,medium,diagram,q0520-how-does-scr-work.png
+521,What is SCR triggering?,medium,illustration,q0521-what-is-scr-triggering.png
+522,What happens after SCR turns ON?,medium,illustration,q0522-what-happens-after-scr-turns-on.png
+523,What is latching current in SCR?,medium,illustration,q0523-what-is-latching-current-in-scr.png
+524,What is holding current in SCR?,medium,illustration,q0524-what-is-holding-current-in-scr.png
+525,What is forward blocking mode in SCR?,basic,illustration,q0525-what-is-forward-blocking-mode-in-scr.png
+526,What is forward conduction mode in SCR?,basic,diagram,q0526-what-is-forward-conduction-mode-in-scr.png
+527,What is reverse blocking mode in SCR?,basic,illustration,q0527-what-is-reverse-blocking-mode-in-scr.png
+528,What are the methods of SCR triggering?,medium,illustration,q0528-what-are-the-methods-of-scr-triggering.png
+529,Why is gate triggering commonly used?,medium,illustration,q0529-why-is-gate-triggering-commonly-used.png
+530,What is SCR commutation?,advanced,illustration,q0530-what-is-scr-commutation.png
+531,Why is commutation necessary in SCR?,advanced,illustration,q0531-why-is-commutation-necessary-in-scr.png
+532,What are applications of SCR?,medium,diagram,q0532-what-are-applications-of-scr.png
+533,What are advantages of SCR?,medium,illustration,q0533-what-are-advantages-of-scr.png
+534,What are disadvantages of SCR?,medium,illustration,q0534-what-are-disadvantages-of-scr.png
+535,What is TRIAC?,basic,illustration,q0535-what-is-triac.png
+536,Why is TRIAC called bidirectional device?,medium,diagram,q0536-why-is-triac-called-bidirectional-device.png
+537,What are the terminals of TRIAC?,basic,illustration,q0537-what-are-the-terminals-of-triac.png
+538,What is the main application of TRIAC?,basic,diagram,q0538-what-is-the-main-application-of-triac.png
+539,How does TRIAC work?,basic,diagram,q0539-how-does-triac-work.png
+540,Difference between SCR and TRIAC?,medium,diagram,q0540-difference-between-scr-and-triac.png
+541,What is DIAC?,basic,illustration,q0541-what-is-diac.png
+542,Why is DIAC used with TRIAC?,medium,illustration,q0542-why-is-diac-used-with-triac.png
+543,What is phase control using SCR/TRIAC?,medium,diagram,q0543-what-is-phase-control-using-scr-triac.png
+544,What is firing angle in SCR?,basic,illustration,q0544-what-is-firing-angle-in-scr.png
+545,How does firing angle affect output power?,medium,diagram,q0545-how-does-firing-angle-affect-output-power.png
+550,What is a chopper circuit?,medium,illustration,q0550-what-is-a-chopper-circuit.png
+551,What is an inverter?,medium,diagram,q0551-what-is-an-inverter.png
+552,What is converter in power electronics?,medium,diagram,q0552-what-is-converter-in-power-electronics.png
+559,What causes SCR failure?,advanced,diagram,q0559-what-causes-scr-failure.png
+560,What causes TRIAC failure?,advanced,illustration,q0560-what-causes-triac-failure.png
+561,What is dv/dt protection in SCR?,advanced,illustration,q0561-what-is-dv-dt-protection-in-scr.png
+562,What is di/dt protection in SCR?,advanced,illustration,q0562-what-is-di-dt-protection-in-scr.png
+563,What is snubber circuit?,advanced,illustration,q0563-what-is-snubber-circuit.png
+564,Why are snubber circuits important?,advanced,illustration,q0564-why-are-snubber-circuits-important.png
+566,Why are IGBTs commonly used in EV inverters?,advanced,diagram,q0566-why-are-igbts-commonly-used-in-ev-inverters.png
+567,What is PWM in power electronics?,advanced,illustration,q0567-what-is-pwm-in-power-electronics.png
+568,Why is PWM important?,medium,diagram,q0568-why-is-pwm-important.png
+569,What is gate driver circuit?,advanced,diagram,q0569-what-is-gate-driver-circuit.png
+571,What is an amplifier?,basic,diagram,q0571-what-is-an-amplifier.png
+572,Why are amplifiers important?,medium,diagram,q0572-why-are-amplifiers-important.png
+573,What are the main functions of an amplifier?,basic,diagram,q0573-what-are-the-main-functions-of-an-amplifier.png
+574,What are the types of amplifiers?,basic,diagram,q0574-what-are-the-types-of-amplifiers.png
+575,What is voltage amplifier?,basic,illustration,q0575-what-is-voltage-amplifier.png
+576,What is current amplifier?,basic,illustration,q0576-what-is-current-amplifier.png
+577,What is power amplifier?,basic,diagram,q0577-what-is-power-amplifier.png
+578,What is gain in amplifier?,basic,diagram,q0578-what-is-gain-in-amplifier.png
+582,What is decibel (dB) in amplifiers?,basic,illustration,q0582-what-is-decibel-db-in-amplifiers.png
+584,What is bandwidth of amplifier?,basic,illustration,q0584-what-is-bandwidth-of-amplifier.png
+586,What is frequency response of amplifier?,basic,illustration,q0586-what-is-frequency-response-of-amplifier.png
+588,What is input impedance of amplifier?,basic,illustration,q0588-what-is-input-impedance-of-amplifier.png
+589,What is output impedance of amplifier?,basic,illustration,q0589-what-is-output-impedance-of-amplifier.png
+590,What is transistor amplifier?,medium,illustration,q0590-what-is-transistor-amplifier.png
+591,How does transistor amplifier work?,medium,illustration,q0591-how-does-transistor-amplifier-work.png
+592,What are the common transistor amplifier configurations?,medium,illustration,q0592-what-are-the-common-transistor-amplifier-configurations.png
+593,Which transistor configuration gives highest voltage gain?,advanced,illustration,q0593-which-transistor-configuration-gives-highest-voltage-gain.png
+594,What is coupling in amplifiers?,medium,diagram,q0594-what-is-coupling-in-amplifiers.png
+595,What are the types of amplifier coupling?,medium,illustration,q0595-what-are-the-types-of-amplifier-coupling.png
+596,What is RC coupled amplifier?,medium,illustration,q0596-what-is-rc-coupled-amplifier.png
+597,What is direct coupled amplifier?,medium,illustration,q0597-what-is-direct-coupled-amplifier.png
+598,What is transformer coupled amplifier?,medium,illustration,q0598-what-is-transformer-coupled-amplifier.png
+600,What is amplifier distortion?,medium,illustration,q0600-what-is-amplifier-distortion.png
+601,What causes amplifier distortion?,advanced,illustration,q0601-what-causes-amplifier-distortion.png
+602,What is clipping distortion?,medium,illustration,q0602-what-is-clipping-distortion.png
+604,What is noise in amplifiers?,advanced,illustration,q0604-what-is-noise-in-amplifiers.png
+605,What causes amplifier noise?,advanced,diagram,q0605-what-causes-amplifier-noise.png
+607,What is feedback in amplifiers?,medium,diagram,q0607-what-is-feedback-in-amplifiers.png
+612,What is amplifier efficiency?,advanced,diagram,q0612-what-is-amplifier-efficiency.png
+613,What are amplifier classes?,basic,diagram,q0613-what-are-amplifier-classes.png
+614,What is Class A amplifier?,basic,illustration,q0614-what-is-class-a-amplifier.png
+615,What is Class B amplifier?,basic,illustration,q0615-what-is-class-b-amplifier.png
+616,What is Class AB amplifier?,basic,illustration,q0616-what-is-class-ab-amplifier.png
+617,What is Class C amplifier?,medium,illustration,q0617-what-is-class-c-amplifier.png
+618,Which amplifier class has highest efficiency?,medium,illustration,q0618-which-amplifier-class-has-highest-efficiency.png
+619,Which amplifier class has lowest distortion?,medium,illustration,q0619-which-amplifier-class-has-lowest-distortion.png
+620,What is push-pull amplifier?,medium,illustration,q0620-what-is-push-pull-amplifier.png
+621,Why are push-pull amplifiers used?,medium,illustration,q0621-why-are-push-pull-amplifiers-used.png
+622,What is differential amplifier?,basic,illustration,q0622-what-is-differential-amplifier.png
+623,What are applications of differential amplifiers?,medium,diagram,q0623-what-are-applications-of-differential-amplifiers.png
+624,What is operational amplifier (Op-Amp)?,basic,illustration,q0624-what-is-operational-amplifier-op-amp.png
+625,What are applications of amplifiers?,medium,diagram,q0625-what-are-applications-of-amplifiers.png
+626,Why do amplifiers require biasing?,medium,illustration,q0626-why-do-amplifiers-require-biasing.png
+627,What happens if amplifier is improperly biased?,medium,illustration,q0627-what-happens-if-amplifier-is-improperly-biased.png
+628,What is thermal runaway in amplifiers?,advanced,diagram,q0628-what-is-thermal-runaway-in-amplifiers.png
+629,Why are heat sinks used in amplifiers?,basic,illustration,q0629-why-are-heat-sinks-used-in-amplifiers.png
+630,What causes amplifier overheating?,medium,diagram,q0630-what-causes-amplifier-overheating.png
+631,What is amplifier stability?,advanced,illustration,q0631-what-is-amplifier-stability.png
+632,What is oscillation in amplifiers?,advanced,diagram,q0632-what-is-oscillation-in-amplifiers.png
+633,What is phase shift in amplifiers?,medium,illustration,q0633-what-is-phase-shift-in-amplifiers.png
+634,Why are amplifiers important in communication systems?,medium,diagram,q0634-why-are-amplifiers-important-in-communication-systems.png
+635,Why are amplifiers one of the most important electronic circuits?,medium,diagram,q0635-why-are-amplifiers-one-of-the-most-important-electronic-circuits.png
+636,What is an oscillator?,basic,diagram,q0636-what-is-an-oscillator.png
+637,Why are oscillators important?,medium,illustration,q0637-why-are-oscillators-important.png
+638,What are the types of oscillators?,medium,illustration,q0638-what-are-the-types-of-oscillators.png
+639,What is sinusoidal oscillator?,basic,diagram,q0639-what-is-sinusoidal-oscillator.png
+640,What is non-sinusoidal oscillator?,medium,diagram,q0640-what-is-non-sinusoidal-oscillator.png
+641,What are waveform circuits?,medium,diagram,q0641-what-are-waveform-circuits.png
+642,What is positive feedback in oscillators?,medium,diagram,q0642-what-is-positive-feedback-in-oscillators.png
+643,Why is positive feedback necessary in oscillators?,medium,illustration,q0643-why-is-positive-feedback-necessary-in-oscillators.png
+646,What determines oscillator frequency?,medium,illustration,q0646-what-determines-oscillator-frequency.png
+647,What is RC oscillator?,basic,illustration,q0647-what-is-rc-oscillator.png
+648,What are applications of RC oscillators?,medium,illustration,q0648-what-are-applications-of-rc-oscillators.png
+649,What is phase shift oscillator?,medium,illustration,q0649-what-is-phase-shift-oscillator.png
+650,How much phase shift is required in phase shift oscillator?,medium,diagram,q0650-how-much-phase-shift-is-required-in-phase-shift-oscillator.png
+651,What is Wien bridge oscillator?,medium,illustration,q0651-what-is-wien-bridge-oscillator.png
+652,Why is Wien bridge oscillator popular?,medium,illustration,q0652-why-is-wien-bridge-oscillator-popular.png
+653,What is LC oscillator?,basic,illustration,q0653-what-is-lc-oscillator.png
+654,What is resonant frequency in LC circuits?,medium,illustration,q0654-what-is-resonant-frequency-in-lc-circuits.png
+655,What is tank circuit?,medium,illustration,q0655-what-is-tank-circuit.png
+656,What is Hartley oscillator?,medium,illustration,q0656-what-is-hartley-oscillator.png
+657,What is Colpitts oscillator?,medium,illustration,q0657-what-is-colpitts-oscillator.png
+658,What is crystal oscillator?,medium,diagram,q0658-what-is-crystal-oscillator.png
+659,Why are crystal oscillators highly stable?,medium,illustration,q0659-why-are-crystal-oscillators-highly-stable.png
+660,What are applications of crystal oscillators?,medium,illustration,q0660-what-are-applications-of-crystal-oscillators.png
+661,What is relaxation oscillator?,medium,illustration,q0661-what-is-relaxation-oscillator.png
+662,What are applications of relaxation oscillators?,medium,illustration,q0662-what-are-applications-of-relaxation-oscillators.png
+670,What is sawtooth waveform?,basic,illustration,q0670-what-is-sawtooth-waveform.png
+671,What is duty cycle?,basic,illustration,q0671-what-is-duty-cycle.png
+672,Why is duty cycle important?,medium,diagram,q0672-why-is-duty-cycle-important.png
+673,What is PWM waveform?,basic,illustration,q0673-what-is-pwm-waveform.png
+674,What are applications of PWM?,medium,diagram,q0674-what-are-applications-of-pwm.png
+675,What causes oscillator instability?,advanced,illustration,q0675-what-causes-oscillator-instability.png
+677,What is oscillator noise?,advanced,illustration,q0677-what-is-oscillator-noise.png
+679,What causes oscillator failure?,advanced,diagram,q0679-what-causes-oscillator-failure.png
+680,Why are oscillators fundamental in electronics?,medium,diagram,q0680-why-are-oscillators-fundamental-in-electronics.png
+681,What is an Operational Amplifier (Op-Amp)?,basic,illustration,q0681-what-is-an-operational-amplifier-op-amp.png
+682,Why is it called operational amplifier?,basic,illustration,q0682-why-is-it-called-operational-amplifier.png
+683,What are the terminals of an Op-Amp?,basic,illustration,q0683-what-are-the-terminals-of-an-op-amp.png
+687,What is the symbol of Op-Amp?,medium,illustration,q0687-what-is-the-symbol-of-op-amp.png
+688,What is open-loop gain in Op-Amp?,basic,illustration,q0688-what-is-open-loop-gain-in-op-amp.png
+689,Why is Op-Amp open-loop gain very high?,medium,diagram,q0689-why-is-op-amp-open-loop-gain-very-high.png
+691,Why is feedback used in Op-Amps?,medium,diagram,q0691-why-is-feedback-used-in-op-amps.png
+692,What is negative feedback in Op-Amp?,medium,diagram,q0692-what-is-negative-feedback-in-op-amp.png
+693,What are the characteristics of an ideal Op-Amp?,basic,illustration,q0693-what-are-the-characteristics-of-an-ideal-op-amp.png
+697,What is input bias current?,advanced,diagram,q0697-what-is-input-bias-current.png
+700,What is bandwidth in Op-Amp?,medium,illustration,q0700-what-is-bandwidth-in-op-amp.png
+703,What is virtual ground in Op-Amp?,medium,illustration,q0703-what-is-virtual-ground-in-op-amp.png
+704,What is inverting amplifier?,medium,illustration,q0704-what-is-inverting-amplifier.png
+705,What is voltage gain of inverting amplifier?,medium,illustration,q0705-what-is-voltage-gain-of-inverting-amplifier.png
+706,What is non-inverting amplifier?,medium,illustration,q0706-what-is-non-inverting-amplifier.png
+707,What is voltage gain of non-inverting amplifier?,medium,illustration,q0707-what-is-voltage-gain-of-non-inverting-amplifier.png
+708,Difference between inverting and non-inverting amplifier?,medium,illustration,q0708-difference-between-inverting-and-non-inverting-amplifier.png
+711,What is summing amplifier?,medium,illustration,q0711-what-is-summing-amplifier.png
+712,What is subtractor circuit?,medium,illustration,q0712-what-is-subtractor-circuit.png
+713,What is integrator circuit?,medium,illustration,q0713-what-is-integrator-circuit.png
+714,What is differentiator circuit?,medium,illustration,q0714-what-is-differentiator-circuit.png
+715,What is comparator using Op-Amp?,medium,illustration,q0715-what-is-comparator-using-op-amp.png
+716,What are applications of comparators?,medium,diagram,q0716-what-are-applications-of-comparators.png
+717,What is Schmitt trigger?,medium,diagram,q0717-what-is-schmitt-trigger.png
+718,What is hysteresis in Schmitt trigger?,medium,illustration,q0718-what-is-hysteresis-in-schmitt-trigger.png
+719,What is active filter using Op-Amp?,medium,diagram,q0719-what-is-active-filter-using-op-amp.png
+720,What are the types of active filters?,medium,illustration,q0720-what-are-the-types-of-active-filters.png
+721,What is low-pass filter?,basic,illustration,q0721-what-is-low-pass-filter.png
+722,What is high-pass filter?,basic,illustration,q0722-what-is-high-pass-filter.png
+723,What is band-pass filter?,basic,illustration,q0723-what-is-band-pass-filter.png
+724,What is oscillator using Op-Amp?,medium,illustration,q0724-what-is-oscillator-using-op-amp.png
+725,What is clipping circuit using Op-Amp?,medium,illustration,q0725-what-is-clipping-circuit-using-op-amp.png
+726,What is clamping circuit using Op-Amp?,medium,illustration,q0726-what-is-clamping-circuit-using-op-amp.png
+727,What is instrumentation amplifier?,medium,illustration,q0727-what-is-instrumentation-amplifier.png
+728,What are applications of instrumentation amplifiers?,medium,diagram,q0728-what-are-applications-of-instrumentation-amplifiers.png
+729,What is Op-Amp saturation?,medium,illustration,q0729-what-is-op-amp-saturation.png
+730,What causes Op-Amp distortion?,advanced,diagram,q0730-what-causes-op-amp-distortion.png
+731,What causes Op-Amp oscillation?,advanced,diagram,q0731-what-causes-op-amp-oscillation.png
+732,What is Op-Amp compensation?,advanced,illustration,q0732-what-is-op-amp-compensation.png
+733,What are applications of Op-Amps?,medium,diagram,q0733-what-are-applications-of-op-amps.png
+734,Why are Op-Amps widely used in electronics?,medium,illustration,q0734-why-are-op-amps-widely-used-in-electronics.png
+737,What is dual power supply in Op-Amps?,medium,illustration,q0737-what-is-dual-power-supply-in-op-amps.png
+738,What is single supply Op-Amp operation?,medium,illustration,q0738-what-is-single-supply-op-amp-operation.png
+739,What is rail-to-rail Op-Amp?,medium,illustration,q0739-what-is-rail-to-rail-op-amp.png
+740,Why are rail-to-rail Op-Amps important?,medium,diagram,q0740-why-are-rail-to-rail-op-amps-important.png
+741,What is Op-Amp noise?,advanced,diagram,q0741-what-is-op-amp-noise.png
+742,What is thermal drift in Op-Amp?,advanced,illustration,q0742-what-is-thermal-drift-in-op-amp.png
+743,Why is temperature stability important in Op-Amps?,advanced,diagram,q0743-why-is-temperature-stability-important-in-op-amps.png
+744,What is precision Op-Amp?,medium,diagram,q0744-what-is-precision-op-amp.png
+745,What is power Op-Amp?,medium,diagram,q0745-what-is-power-op-amp.png
+746,How do you test an Op-Amp?,advanced,diagram,q0746-how-do-you-test-an-op-amp.png
+747,What causes Op-Amp failure?,advanced,illustration,q0747-what-causes-op-amp-failure.png
+748,Why are Op-Amps one of the most important ICs in electronics?,medium,diagram,q0748-why-are-op-amps-one-of-the-most-important-ics-in-electronics.png
+772,What is a logic gate?,basic,diagram,q0772-what-is-a-logic-gate.png
+773,What is an AND gate?,basic,illustration,q0773-what-is-an-and-gate.png
+774,What is an OR gate?,basic,illustration,q0774-what-is-an-or-gate.png
+775,What is a NOT gate?,basic,illustration,q0775-what-is-a-not-gate.png
+776,What is NAND gate?,basic,diagram,q0776-what-is-nand-gate.png
+777,Why is NAND gate called universal gate?,medium,illustration,q0777-why-is-nand-gate-called-universal-gate.png
+778,What is NOR gate?,basic,diagram,q0778-what-is-nor-gate.png
+779,Why is NOR gate called universal gate?,medium,illustration,q0779-why-is-nor-gate-called-universal-gate.png
+780,What is XOR gate?,basic,illustration,q0780-what-is-xor-gate.png
+781,What is XNOR gate?,basic,illustration,q0781-what-is-xnor-gate.png
+786,What is combinational circuit?,basic,diagram,q0786-what-is-combinational-circuit.png
+787,What is sequential circuit?,basic,diagram,q0787-what-is-sequential-circuit.png
+788,What is a flip-flop?,basic,illustration,q0788-what-is-a-flip-flop.png
+805,What is memory in digital electronics?,basic,diagram,q0805-what-is-memory-in-digital-electronics.png
+808,What is microprocessor?,basic,diagram,q0808-what-is-microprocessor.png
+809,What is microcontroller?,basic,diagram,q0809-what-is-microcontroller.png
+811,What is a logic gate?,basic,illustration,q0811-what-is-a-logic-gate.png
+812,Why are logic gates important?,medium,diagram,q0812-why-are-logic-gates-important.png
+813,What are the basic logic gates?,basic,illustration,q0813-what-are-the-basic-logic-gates.png
+814,What is an AND gate?,basic,illustration,q0814-what-is-an-and-gate.png
+815,What is the Boolean expression of AND gate?,basic,illustration,q0815-what-is-the-boolean-expression-of-and-gate.png
+816,What is an OR gate?,basic,illustration,q0816-what-is-an-or-gate.png
+817,What is the Boolean expression of OR gate?,basic,illustration,q0817-what-is-the-boolean-expression-of-or-gate.png
+818,What is a NOT gate?,basic,illustration,q0818-what-is-a-not-gate.png
+819,What is the Boolean expression of NOT gate?,basic,illustration,q0819-what-is-the-boolean-expression-of-not-gate.png
+820,What is a NAND gate?,basic,diagram,q0820-what-is-a-nand-gate.png
+821,What is the Boolean expression of NAND gate?,basic,illustration,q0821-what-is-the-boolean-expression-of-nand-gate.png
+822,Why is NAND gate called universal gate?,medium,diagram,q0822-why-is-nand-gate-called-universal-gate.png
+823,What is a NOR gate?,basic,diagram,q0823-what-is-a-nor-gate.png
+824,What is the Boolean expression of NOR gate?,basic,illustration,q0824-what-is-the-boolean-expression-of-nor-gate.png
+825,Why is NOR gate called universal gate?,medium,diagram,q0825-why-is-nor-gate-called-universal-gate.png
+826,What is an XOR gate?,basic,illustration,q0826-what-is-an-xor-gate.png
+827,What is the Boolean expression of XOR gate?,basic,illustration,q0827-what-is-the-boolean-expression-of-xor-gate.png
+828,What is an XNOR gate?,basic,illustration,q0828-what-is-an-xnor-gate.png
+829,What is the Boolean expression of XNOR gate?,basic,illustration,q0829-what-is-the-boolean-expression-of-xnor-gate.png
+853,What is combinational logic circuit?,basic,diagram,q0853-what-is-combinational-logic-circuit.png
+854,What are examples of combinational circuits?,basic,diagram,q0854-what-are-examples-of-combinational-circuits.png
+855,Why are logic gates and Boolean algebra fundamental in digital electronics?,medium,diagram,q0855-why-are-logic-gates-and-boolean-algebra-fundamental-in-digital-electro.png
+856,What is a flip-flop?,basic,diagram,q0856-what-is-a-flip-flop.png
+857,Why are flip-flops important?,medium,diagram,q0857-why-are-flip-flops-important.png
+859,What is sequential logic circuit?,basic,diagram,q0859-what-is-sequential-logic-circuit.png
+860,Difference between combinational and sequential circuits?,medium,diagram,q0860-difference-between-combinational-and-sequential-circuits.png
+862,Why is clock important in flip-flops?,medium,illustration,q0862-why-is-clock-important-in-flip-flops.png
+863,What are the types of flip-flops?,basic,diagram,q0863-what-are-the-types-of-flip-flops.png
+864,What is SR flip-flop?,basic,illustration,q0864-what-is-sr-flip-flop.png
+865,What is the function of SET in SR flip-flop?,basic,illustration,q0865-what-is-the-function-of-set-in-sr-flip-flop.png
+866,What is the function of RESET in SR flip-flop?,basic,illustration,q0866-what-is-the-function-of-reset-in-sr-flip-flop.png
+867,What is invalid condition in SR flip-flop?,medium,illustration,q0867-what-is-invalid-condition-in-sr-flip-flop.png
+868,What is JK flip-flop?,medium,illustration,q0868-what-is-jk-flip-flop.png
+869,Why is JK flip-flop widely used?,medium,diagram,q0869-why-is-jk-flip-flop-widely-used.png
+870,What happens when J = K = 1 in JK flip-flop?,medium,illustration,q0870-what-happens-when-j-k-1-in-jk-flip-flop.png
+871,What is D flip-flop?,basic,illustration,q0871-what-is-d-flip-flop.png
+872,Why is D flip-flop important?,medium,diagram,q0872-why-is-d-flip-flop-important.png
+873,What is T flip-flop?,medium,illustration,q0873-what-is-t-flip-flop.png
+878,What is master-slave flip-flop?,medium,diagram,q0878-what-is-master-slave-flip-flop.png
+881,What is propagation delay in flip-flops?,advanced,illustration,q0881-what-is-propagation-delay-in-flip-flops.png
+884,What is a register?,medium,diagram,q0884-what-is-a-register.png
+885,What are the types of registers?,basic,diagram,q0885-what-are-the-types-of-registers.png
+886,What is shift register?,medium,illustration,q0886-what-is-shift-register.png
+887,What are applications of shift registers?,medium,diagram,q0887-what-are-applications-of-shift-registers.png
+888,What is Serial-In Serial-Out (SISO) register?,basic,illustration,q0888-what-is-serial-in-serial-out-siso-register.png
+889,What is Serial-In Parallel-Out (SIPO) register?,basic,illustration,q0889-what-is-serial-in-parallel-out-sipo-register.png
+890,What is Parallel-In Serial-Out (PISO) register?,basic,illustration,q0890-what-is-parallel-in-serial-out-piso-register.png
+891,What is Parallel-In Parallel-Out (PIPO) register?,basic,illustration,q0891-what-is-parallel-in-parallel-out-pipo-register.png
+892,What is a counter?,basic,diagram,q0892-what-is-a-counter.png
+893,What are the types of counters?,basic,diagram,q0893-what-are-the-types-of-counters.png
+894,What is asynchronous counter?,medium,illustration,q0894-what-is-asynchronous-counter.png
+895,What is synchronous counter?,medium,illustration,q0895-what-is-synchronous-counter.png
+896,Why are synchronous counters faster?,advanced,illustration,q0896-why-are-synchronous-counters-faster.png
+897,What is MOD number in counters?,basic,diagram,q0897-what-is-mod-number-in-counters.png
+898,What is binary counter?,basic,illustration,q0898-what-is-binary-counter.png
+899,What is decade counter?,medium,diagram,q0899-what-is-decade-counter.png
+900,What is up counter?,basic,illustration,q0900-what-is-up-counter.png
+901,What is down counter?,basic,illustration,q0901-what-is-down-counter.png
+902,What is up-down counter?,medium,diagram,q0902-what-is-up-down-counter.png
+903,What are applications of counters?,medium,diagram,q0903-what-are-applications-of-counters.png
+904,What is ring counter?,medium,diagram,q0904-what-is-ring-counter.png
+905,What is Johnson counter?,medium,illustration,q0905-what-is-johnson-counter.png
+906,What is frequency division using flip-flops?,medium,illustration,q0906-what-is-frequency-division-using-flip-flops.png
+907,Why are registers and counters important in digital systems?,medium,diagram,q0907-why-are-registers-and-counters-important-in-digital-systems.png
+908,What causes flip-flop malfunction?,advanced,diagram,q0908-what-causes-flip-flop-malfunction.png
+909,Why are flip-flops considered the foundation of digital memory systems?,medium,illustration,q0909-why-are-flip-flops-considered-the-foundation-of-digital-memory-systems.png
+910,What is ADC?,basic,diagram,q0910-what-is-adc.png
+911,Why is ADC important?,medium,illustration,q0911-why-is-adc-important.png
+914,What is DAC?,basic,diagram,q0914-what-is-dac.png
+915,Why is DAC important?,medium,diagram,q0915-why-is-dac-important.png
+917,What are the main stages of ADC?,medium,diagram,q0917-what-are-the-main-stages-of-adc.png
+918,What is sampling?,basic,illustration,q0918-what-is-sampling.png
+919,What is sampling frequency?,basic,illustration,q0919-what-is-sampling-frequency.png
+920,Why is sampling frequency important?,medium,illustration,q0920-why-is-sampling-frequency-important.png
+926,What is resolution in ADC?,medium,illustration,q0926-what-is-resolution-in-adc.png
+927,Why is higher ADC resolution better?,medium,illustration,q0927-why-is-higher-adc-resolution-better.png
+928,What is an 8-bit ADC?,basic,illustration,q0928-what-is-an-8-bit-adc.png
+929,What is encoding in ADC?,medium,diagram,q0929-what-is-encoding-in-adc.png
+930,What are the types of ADC?,medium,illustration,q0930-what-are-the-types-of-adc.png
+931,What is flash ADC?,medium,illustration,q0931-what-is-flash-adc.png
+932,What is successive approximation ADC?,medium,diagram,q0932-what-is-successive-approximation-adc.png
+933,What is dual slope ADC?,medium,illustration,q0933-what-is-dual-slope-adc.png
+934,What is sigma-delta ADC?,medium,diagram,q0934-what-is-sigma-delta-adc.png
+935,What is conversion time in ADC?,medium,illustration,q0935-what-is-conversion-time-in-adc.png
+936,What is ADC accuracy?,medium,illustration,q0936-what-is-adc-accuracy.png
+937,What affects ADC accuracy?,advanced,illustration,q0937-what-affects-adc-accuracy.png
+938,What is DAC resolution?,basic,illustration,q0938-what-is-dac-resolution.png
+939,What are the types of DAC?,medium,illustration,q0939-what-are-the-types-of-dac.png
+940,What is R-2R ladder DAC?,medium,illustration,q0940-what-is-r-2r-ladder-dac.png
+941,What is settling time in DAC?,medium,illustration,q0941-what-is-settling-time-in-dac.png
+942,What is full-scale output in DAC?,basic,illustration,q0942-what-is-full-scale-output-in-dac.png
+943,What are applications of ADC?,basic,diagram,q0943-what-are-applications-of-adc.png
+944,What are applications of DAC?,basic,diagram,q0944-what-are-applications-of-dac.png
+947,Why are filters used before ADC?,medium,diagram,q0947-why-are-filters-used-before-adc.png
+948,What is dynamic range in ADC/DAC?,advanced,illustration,q0948-what-is-dynamic-range-in-adc-dac.png
+949,What is SNR in ADC?,medium,illustration,q0949-what-is-snr-in-adc.png
+950,Why are ADC and DAC essential in modern electronics?,basic,diagram,q0950-why-are-adc-and-dac-essential-in-modern-electronics.png
+951,What is a microprocessor?,basic,diagram,q0951-what-is-a-microprocessor.png
+952,Why is microprocessor important?,basic,diagram,q0952-why-is-microprocessor-important.png
+953,What are the main functions of a microprocessor?,basic,diagram,q0953-what-are-the-main-functions-of-a-microprocessor.png
+954,What are the main parts of a microprocessor?,basic,diagram,q0954-what-are-the-main-parts-of-a-microprocessor.png
+955,What is ALU in microprocessor?,basic,illustration,q0955-what-is-alu-in-microprocessor.png
+957,What are registers in microprocessor?,basic,diagram,q0957-what-are-registers-in-microprocessor.png
+958,Why are registers important?,medium,diagram,q0958-why-are-registers-important.png
+959,What is clock signal in microprocessor?,basic,illustration,q0959-what-is-clock-signal-in-microprocessor.png
+967,What is memory in microprocessor systems?,basic,diagram,q0967-what-is-memory-in-microprocessor-systems.png
+968,What are the types of memory?,medium,diagram,q0968-what-are-the-types-of-memory.png
+971,What is cache memory?,medium,diagram,q0971-what-is-cache-memory.png
+972,What is data bus?,basic,diagram,q0972-what-is-data-bus.png
+973,What is address bus?,basic,diagram,q0973-what-is-address-bus.png
+974,What is control bus?,basic,diagram,q0974-what-is-control-bus.png
+975,What is program counter (PC)?,basic,diagram,q0975-what-is-program-counter-pc.png
+977,What is stack memory?,basic,diagram,q0977-what-is-stack-memory.png
+978,What is interrupt in microprocessor?,medium,diagram,q0978-what-is-interrupt-in-microprocessor.png
+982,What is microprocessor architecture?,medium,diagram,q0982-what-is-microprocessor-architecture.png
+983,What is 8-bit microprocessor?,basic,diagram,q0983-what-is-8-bit-microprocessor.png
+984,What is 16-bit microprocessor?,basic,diagram,q0984-what-is-16-bit-microprocessor.png
+985,What is 32-bit microprocessor?,basic,diagram,q0985-what-is-32-bit-microprocessor.png
+986,What is 64-bit microprocessor?,basic,diagram,q0986-what-is-64-bit-microprocessor.png
+987,What is pipelining in microprocessor?,medium,illustration,q0987-what-is-pipelining-in-microprocessor.png
+988,What is multiprocessing?,medium,diagram,q0988-what-is-multiprocessing.png
+989,What is clock cycle?,basic,illustration,q0989-what-is-clock-cycle.png
+990,What is instruction cycle?,medium,diagram,q0990-what-is-instruction-cycle.png
+994,What are applications of microprocessors?,basic,diagram,q0994-what-are-applications-of-microprocessors.png
+995,Difference between microprocessor and microcontroller?,medium,diagram,q0995-difference-between-microprocessor-and-microcontroller.png
+997,What causes microprocessor overheating?,advanced,illustration,q0997-what-causes-microprocessor-overheating.png
+998,Why are heat sinks used with processors?,basic,illustration,q0998-why-are-heat-sinks-used-with-processors.png
+999,What is semiconductor fabrication importance in processors?,advanced,diagram,q0999-what-is-semiconductor-fabrication-importance-in-processors.png
+1000,Why are microprocessors one of the greatest inventions in electronics?,basic,diagram,q1000-why-are-microprocessors-one-of-the-greatest-inventions-in-electronics.png
+1001,What is a microcontroller?,basic,diagram,q1001-what-is-a-microcontroller.png
+1002,Why are microcontrollers important?,advanced,diagram,q1002-why-are-microcontrollers-important.png
+1004,Difference between microprocessor and microcontroller?,advanced,diagram,q1004-difference-between-microprocessor-and-microcontroller.png
+1005,What are the main components of a microcontroller?,basic,diagram,q1005-what-are-the-main-components-of-a-microcontroller.png
+1006,What is CPU in microcontroller?,basic,diagram,q1006-what-is-cpu-in-microcontroller.png
+1007,What is Flash memory in microcontroller?,basic,diagram,q1007-what-is-flash-memory-in-microcontroller.png
+1008,What is RAM in microcontroller?,basic,diagram,q1008-what-is-ram-in-microcontroller.png
+1009,What are GPIO pins?,basic,illustration,q1009-what-are-gpio-pins.png
+1012,Which languages are commonly used for microcontroller programming?,basic,diagram,q1012-which-languages-are-commonly-used-for-microcontroller-programming.png
+1013,What is bootloader?,medium,diagram,q1013-what-is-bootloader.png
+1014,What is clock source in microcontroller?,basic,diagram,q1014-what-is-clock-source-in-microcontroller.png
+1018,What is interrupt in microcontroller?,medium,diagram,q1018-what-is-interrupt-in-microcontroller.png
+1023,What is timer in microcontroller?,basic,diagram,q1023-what-is-timer-in-microcontroller.png
+1024,What is PWM in microcontroller?,medium,illustration,q1024-what-is-pwm-in-microcontroller.png
+1025,What is ADC in microcontroller?,basic,diagram,q1025-what-is-adc-in-microcontroller.png
+1026,What is DAC in microcontroller?,basic,diagram,q1026-what-is-dac-in-microcontroller.png
+1027,What is UART communication?,basic,diagram,q1027-what-is-uart-communication.png
+1028,What is SPI communication?,medium,diagram,q1028-what-is-spi-communication.png
+1029,What is I2C communication?,medium,illustration,q1029-what-is-i2c-communication.png
+1040,What is H-bridge circuit?,medium,illustration,q1040-what-is-h-bridge-circuit.png
+1041,What is embedded debugging?,medium,diagram,q1041-what-is-embedded-debugging.png
+1042,What are common debugging tools?,medium,diagram,q1042-what-are-common-debugging-tools.png
+1050,Why are microcontrollers considered the heart of embedded systems?,basic,diagram,q1050-why-are-microcontrollers-considered-the-heart-of-embedded-systems.png
+1057,What is UART?,basic,diagram,q1057-what-is-uart.png
+1058,Why is UART called asynchronous communication?,advanced,diagram,q1058-why-is-uart-called-asynchronous-communication.png
+1059,What are the UART communication lines?,basic,diagram,q1059-what-are-the-uart-communication-lines.png
+1060,What is baud rate in UART?,medium,illustration,q1060-what-is-baud-rate-in-uart.png
+1062,What is parity bit in UART?,medium,illustration,q1062-what-is-parity-bit-in-uart.png
+1063,What are stop bits in UART?,medium,illustration,q1063-what-are-stop-bits-in-uart.png
+1064,What are advantages of UART?,medium,diagram,q1064-what-are-advantages-of-uart.png
+1065,What are disadvantages of UART?,medium,diagram,q1065-what-are-disadvantages-of-uart.png
+1066,What is SPI?,medium,diagram,q1066-what-is-spi.png
+1067,Why is SPI called synchronous communication?,advanced,illustration,q1067-why-is-spi-called-synchronous-communication.png
+1068,What are SPI communication lines?,medium,diagram,q1068-what-are-spi-communication-lines.png
+1069,What is MOSI in SPI?,basic,diagram,q1069-what-is-mosi-in-spi.png
+1070,What is MISO in SPI?,basic,diagram,q1070-what-is-miso-in-spi.png
+1071,What is SCLK in SPI?,basic,diagram,q1071-what-is-sclk-in-spi.png
+1072,What is chip select (CS/SS) in SPI?,basic,diagram,q1072-what-is-chip-select-cs-ss-in-spi.png
+1073,What are advantages of SPI?,medium,diagram,q1073-what-are-advantages-of-spi.png
+1074,What are disadvantages of SPI?,medium,diagram,q1074-what-are-disadvantages-of-spi.png
+1075,What is I2C?,medium,diagram,q1075-what-is-i2c.png
+1076,Why is I2C popular in embedded systems?,advanced,diagram,q1076-why-is-i2c-popular-in-embedded-systems.png
+1077,What are I2C communication lines?,medium,illustration,q1077-what-are-i2c-communication-lines.png
+1080,What is addressing in I2C?,medium,diagram,q1080-what-is-addressing-in-i2c.png
+1081,What are advantages of I2C?,medium,diagram,q1081-what-are-advantages-of-i2c.png
+1082,What are disadvantages of I2C?,medium,diagram,q1082-what-are-disadvantages-of-i2c.png
+1091,"Difference between UART, SPI, I2C, and CAN?",advanced,diagram,q1091-difference-between-uart-spi-i2c-and-can.png
+1094,What is protocol debugging?,advanced,diagram,q1094-what-is-protocol-debugging.png
+1148,What are the types of power converters?,medium,diagram,q1148-what-are-the-types-of-power-converters.png
+1149,What is a rectifier?,medium,diagram,q1149-what-is-a-rectifier.png
+1150,What is an inverter?,medium,diagram,q1150-what-is-an-inverter.png
+1155,What is PWM?,basic,illustration,q1155-what-is-pwm.png
+1156,How does PWM work?,advanced,illustration,q1156-how-does-pwm-work.png
+1157,What are applications of PWM?,medium,diagram,q1157-what-are-applications-of-pwm.png
+1171,What is snubber circuit?,advanced,illustration,q1171-what-is-snubber-circuit.png
+1172,What is gate driver circuit?,advanced,diagram,q1172-what-is-gate-driver-circuit.png
+1178,What is SMPS?,medium,diagram,q1178-what-is-smps.png
+1179,Why is SMPS widely used?,advanced,diagram,q1179-why-is-smps-widely-used.png
+1180,What is the basic working principle of SMPS?,medium,diagram,q1180-what-is-the-basic-working-principle-of-smps.png
+1181,What are the main blocks of SMPS?,medium,diagram,q1181-what-are-the-main-blocks-of-smps.png
+1182,What is rectifier section in SMPS?,medium,illustration,q1182-what-is-rectifier-section-in-smps.png
+1183,Why is high-frequency switching used in SMPS?,advanced,diagram,q1183-why-is-high-frequency-switching-used-in-smps.png
+1184,What is PWM controller in SMPS?,medium,diagram,q1184-what-is-pwm-controller-in-smps.png
+1185,What is feedback circuit in SMPS?,medium,diagram,q1185-what-is-feedback-circuit-in-smps.png
+1186,Why is feedback important in SMPS?,advanced,diagram,q1186-why-is-feedback-important-in-smps.png
+1187,What are the types of SMPS?,medium,diagram,q1187-what-are-the-types-of-smps.png
+1188,What is buck converter?,medium,illustration,q1188-what-is-buck-converter.png
+1189,What is boost converter?,medium,illustration,q1189-what-is-boost-converter.png
+1190,What is buck-boost converter?,medium,illustration,q1190-what-is-buck-boost-converter.png
+1191,What is flyback converter?,advanced,illustration,q1191-what-is-flyback-converter.png
+1192,What is transformer isolation in SMPS?,advanced,diagram,q1192-what-is-transformer-isolation-in-smps.png
+1194,Why are filters used in power supplies?,advanced,illustration,q1194-why-are-filters-used-in-power-supplies.png
+1198,What is efficiency in SMPS?,medium,diagram,q1198-what-is-efficiency-in-smps.png
+1199,Why is SMPS more efficient than linear power supply?,advanced,diagram,q1199-why-is-smps-more-efficient-than-linear-power-supply.png
+1203,What causes SMPS noise?,advanced,diagram,q1203-what-causes-smps-noise.png
+1204,What is EMI in SMPS?,advanced,illustration,q1204-what-is-emi-in-smps.png
+1205,How is EMI reduced in SMPS?,advanced,diagram,q1205-how-is-emi-reduced-in-smps.png
+1208,What is short-circuit protection?,medium,diagram,q1208-what-is-short-circuit-protection.png
+1209,What causes SMPS failure?,advanced,diagram,q1209-what-causes-smps-failure.png
+1210,What are common faulty components in SMPS?,advanced,diagram,q1210-what-are-common-faulty-components-in-smps.png
+1211,Why do capacitors fail in SMPS?,advanced,diagram,q1211-why-do-capacitors-fail-in-smps.png
+1212,What is startup problem in SMPS?,advanced,diagram,q1212-what-is-startup-problem-in-smps.png
+1213,What are applications of SMPS?,basic,diagram,q1213-what-are-applications-of-smps.png
+1214,Why are SMPS systems essential in modern electronics?,basic,diagram,q1214-why-are-smps-systems-essential-in-modern-electronics.png
+1215,What is an inverter?,basic,diagram,q1215-what-is-an-inverter.png
+1216,Why are inverters important?,basic,diagram,q1216-why-are-inverters-important.png
+1217,What are applications of inverters?,basic,diagram,q1217-what-are-applications-of-inverters.png
+1218,What are the types of inverters?,basic,illustration,q1218-what-are-the-types-of-inverters.png
+1219,What is square wave inverter?,medium,illustration,q1219-what-is-square-wave-inverter.png
+1220,What are disadvantages of square wave inverter?,medium,diagram,q1220-what-are-disadvantages-of-square-wave-inverter.png
+1221,What is modified sine wave inverter?,medium,illustration,q1221-what-is-modified-sine-wave-inverter.png
+1222,What is pure sine wave inverter?,medium,illustration,q1222-what-is-pure-sine-wave-inverter.png
+1223,Why are pure sine wave inverters preferred?,advanced,diagram,q1223-why-are-pure-sine-wave-inverters-preferred.png
+1224,What is PWM in inverter circuits?,advanced,illustration,q1224-what-is-pwm-in-inverter-circuits.png
+1225,What are the main components of an inverter?,basic,diagram,q1225-what-are-the-main-components-of-an-inverter.png
+1226,What are power switches used in inverters?,basic,illustration,q1226-what-are-power-switches-used-in-inverters.png
+1227,What is a converter?,basic,diagram,q1227-what-is-a-converter.png
+1228,What are the types of converters?,basic,diagram,q1228-what-are-the-types-of-converters.png
+1229,What is a rectifier converter?,basic,illustration,q1229-what-is-a-rectifier-converter.png
+1230,What is DC-DC converter?,medium,diagram,q1230-what-is-dc-dc-converter.png
+1231,What are the types of DC-DC converters?,medium,illustration,q1231-what-are-the-types-of-dc-dc-converters.png
+1232,What is buck converter?,medium,diagram,q1232-what-is-buck-converter.png
+1233,What is boost converter?,medium,diagram,q1233-what-is-boost-converter.png
+1234,What is buck-boost converter?,medium,diagram,q1234-what-is-buck-boost-converter.png
+1247,What causes inverter failure?,advanced,diagram,q1247-what-causes-inverter-failure.png
+1249,Why is cooling important in inverters and UPS systems?,advanced,diagram,q1249-why-is-cooling-important-in-inverters-and-ups-systems.png
+1250,"Why are inverters, converters, and UPS systems essential in modern electronics?",advanced,diagram,q1250-why-are-inverters-converters-and-ups-systems-essential-in-modern-elect.png
+1251,What is a PCB?,basic,illustration,q1251-what-is-a-pcb.png
+1252,Why are PCBs important?,advanced,diagram,q1252-why-are-pcbs-important.png
+1253,What are the main parts of a PCB?,basic,illustration,q1253-what-are-the-main-parts-of-a-pcb.png
+1254,What is copper trace in PCB?,basic,diagram,q1254-what-is-copper-trace-in-pcb.png
+1255,What is a PCB pad?,medium,illustration,q1255-what-is-a-pcb-pad.png
+1256,What is a via in PCB?,basic,illustration,q1256-what-is-a-via-in-pcb.png
+1258,What is silkscreen in PCB?,basic,illustration,q1258-what-is-silkscreen-in-pcb.png
+1259,What are the types of PCBs?,medium,illustration,q1259-what-are-the-types-of-pcbs.png
+1260,What is single-layer PCB?,basic,illustration,q1260-what-is-single-layer-pcb.png
+1261,What is double-layer PCB?,basic,illustration,q1261-what-is-double-layer-pcb.png
+1262,What is multilayer PCB?,basic,illustration,q1262-what-is-multilayer-pcb.png
+1263,What are PCB components?,basic,diagram,q1263-what-are-pcb-components.png
+1264,What is resistor on PCB?,basic,illustration,q1264-what-is-resistor-on-pcb.png
+1265,What is capacitor on PCB?,basic,illustration,q1265-what-is-capacitor-on-pcb.png
+1266,What is diode on PCB?,basic,diagram,q1266-what-is-diode-on-pcb.png
+1267,What is transistor on PCB?,basic,illustration,q1267-what-is-transistor-on-pcb.png
+1268,What is IC on PCB?,basic,illustration,q1268-what-is-ic-on-pcb.png
+1269,What is PCB designing?,basic,diagram,q1269-what-is-pcb-designing.png
+1270,What software is used for PCB design?,basic,illustration,q1270-what-software-is-used-for-pcb-design.png
+1272,What is PCB layout?,medium,illustration,q1272-what-is-pcb-layout.png
+1273,Why is component placement important in PCB?,advanced,illustration,q1273-why-is-component-placement-important-in-pcb.png
+1274,What is grounding in PCB?,advanced,illustration,q1274-what-is-grounding-in-pcb.png
+1284,What is reflow soldering?,medium,diagram,q1284-what-is-reflow-soldering.png
+1285,What is reflow oven?,basic,diagram,q1285-what-is-reflow-oven.png
+1288,What is solder bridge?,advanced,illustration,q1288-what-is-solder-bridge.png
+1291,What is PCB inspection?,basic,diagram,q1291-what-is-pcb-inspection.png
+1293,What is X-ray inspection in PCB manufacturing?,medium,illustration,q1293-what-is-x-ray-inspection-in-pcb-manufacturing.png
+1294,What is BGA package?,medium,illustration,q1294-what-is-bga-package.png
+1295,What is PCB assembly?,basic,diagram,q1295-what-is-pcb-assembly.png
+1296,What is ESD in electronics manufacturing?,medium,diagram,q1296-what-is-esd-in-electronics-manufacturing.png
+1298,What are common PCB manufacturing defects?,advanced,illustration,q1298-what-are-common-pcb-manufacturing-defects.png
+1299,What is functional testing in electronics manufacturing?,medium,diagram,q1299-what-is-functional-testing-in-electronics-manufacturing.png
+1300,Why are PCB design and electronics manufacturing fundamental in modern electronics?,advanced,diagram,q1300-why-are-pcb-design-and-electronics-manufacturing-fundamental-in-modern.png
+1312,What are characteristics of a good solder joint?,basic,illustration,q1312-what-are-characteristics-of-a-good-solder-joint.png
+1320,What is PCB assembly?,basic,diagram,q1320-what-is-pcb-assembly.png
+1321,What are the steps in PCB assembly?,medium,diagram,q1321-what-are-the-steps-in-pcb-assembly.png
+1323,What is solder bridge?,basic,illustration,q1323-what-is-solder-bridge.png
+1325,Why are soldering and assembly critical in electronics manufacturing?,advanced,diagram,q1325-why-are-soldering-and-assembly-critical-in-electronics-manufacturing.png
+1326,What is semiconductor fabrication?,basic,diagram,q1326-what-is-semiconductor-fabrication.png
+1327,Why is semiconductor fabrication important?,advanced,diagram,q1327-why-is-semiconductor-fabrication-important.png
+1329,Why is silicon widely used in semiconductor fabrication?,advanced,diagram,q1329-why-is-silicon-widely-used-in-semiconductor-fabrication.png
+1330,What is crystal growth in semiconductor fabrication?,basic,illustration,q1330-what-is-crystal-growth-in-semiconductor-fabrication.png
+1331,What is wafer fabrication?,basic,diagram,q1331-what-is-wafer-fabrication.png
+1332,What is oxidation in semiconductor fabrication?,basic,illustration,q1332-what-is-oxidation-in-semiconductor-fabrication.png
+1336,What is masking in semiconductor fabrication?,basic,diagram,q1336-what-is-masking-in-semiconductor-fabrication.png
+1339,What is doping in semiconductors?,basic,illustration,q1339-what-is-doping-in-semiconductors.png
+1342,What is diffusion process?,advanced,diagram,q1342-what-is-diffusion-process.png
+1345,What is CMP in fabrication?,advanced,illustration,q1345-what-is-cmp-in-fabrication.png
+1347,Why are clean rooms essential in semiconductor fabrication?,advanced,diagram,q1347-why-are-clean-rooms-essential-in-semiconductor-fabrication.png
+1349,What is wafer testing?,basic,illustration,q1349-what-is-wafer-testing.png
+1350,What is yield in semiconductor fabrication?,advanced,illustration,q1350-what-is-yield-in-semiconductor-fabrication.png
+1351,What causes semiconductor fabrication defects?,advanced,diagram,q1351-what-causes-semiconductor-fabrication-defects.png
+1354,Why are smaller transistor sizes important?,advanced,diagram,q1354-why-are-smaller-transistor-sizes-important.png
+1355,Why is semiconductor fabrication one of the most advanced technologies in the world?,advanced,diagram,q1355-why-is-semiconductor-fabrication-one-of-the-most-advanced-technologies.png
+1356,What is wafer manufacturing?,basic,diagram,q1356-what-is-wafer-manufacturing.png
+1360,Why is silicon widely used in semiconductor manufacturing?,advanced,diagram,q1360-why-is-silicon-widely-used-in-semiconductor-manufacturing.png
+1361,What is crystal growth in wafer manufacturing?,basic,illustration,q1361-what-is-crystal-growth-in-wafer-manufacturing.png
+1363,What is the Czochralski process?,advanced,illustration,q1363-what-is-the-czochralski-process.png
+1370,What is oxidation in wafer processing?,basic,diagram,q1370-what-is-oxidation-in-wafer-processing.png
+1372,Why is silicon dioxide important in wafer fabrication?,advanced,illustration,q1372-why-is-silicon-dioxide-important-in-wafer-fabrication.png
+1381,What is exposure process in lithography?,basic,illustration,q1381-what-is-exposure-process-in-lithography.png
+1382,What is development process in lithography?,basic,diagram,q1382-what-is-development-process-in-lithography.png
+1393,Why is dry etching preferred in advanced fabrication?,advanced,illustration,q1393-why-is-dry-etching-preferred-in-advanced-fabrication.png
+1394,What is clean room in wafer manufacturing?,basic,illustration,q1394-what-is-clean-room-in-wafer-manufacturing.png
+1399,What causes wafer fabrication defects?,advanced,diagram,q1399-what-causes-wafer-fabrication-defects.png
+1400,Why are wafer manufacturing and lithography among the most advanced technologies in the world?,advanced,diagram,q1400-why-are-wafer-manufacturing-and-lithography-among-the-most-advanced-te.png
+1405,What is HEPA filter?,basic,diagram,q1405-what-is-hepa-filter.png
+1406,Why are HEPA filters important?,basic,illustration,q1406-why-are-hepa-filters-important.png
+1407,What is laminar airflow?,medium,illustration,q1407-what-is-laminar-airflow.png
+1408,Why is airflow control important in clean rooms?,advanced,diagram,q1408-why-is-airflow-control-important-in-clean-rooms.png
+1409,What is contamination in electronics manufacturing?,medium,diagram,q1409-what-is-contamination-in-electronics-manufacturing.png
+1437,What is die attach process?,basic,illustration,q1437-what-is-die-attach-process.png
+1443,What are the common types of IC packages?,medium,diagram,q1443-what-are-the-common-types-of-ic-packages.png
+1444,What is DIP package?,basic,illustration,q1444-what-is-dip-package.png
+1445,What is SOP package?,basic,illustration,q1445-what-is-sop-package.png
+1446,What is QFP package?,basic,illustration,q1446-what-is-qfp-package.png
+1447,What is BGA package?,basic,illustration,q1447-what-is-bga-package.png
+1448,Why are BGA packages widely used?,advanced,diagram,q1448-why-are-bga-packages-widely-used.png
+1449,What is QFN package?,basic,illustration,q1449-what-is-qfn-package.png
+1450,What is chip scale package (CSP)?,basic,illustration,q1450-what-is-chip-scale-package-csp.png
+1455,What is semiconductor testing?,basic,diagram,q1455-what-is-semiconductor-testing.png
+1456,Why is semiconductor testing important?,advanced,illustration,q1456-why-is-semiconductor-testing-important.png
+1457,What are the stages of semiconductor testing?,medium,diagram,q1457-what-are-the-stages-of-semiconductor-testing.png
+1459,What is final testing?,basic,diagram,q1459-what-is-final-testing.png
+1460,What is burn-in testing?,medium,diagram,q1460-what-is-burn-in-testing.png
+1461,Why is burn-in testing important?,advanced,illustration,q1461-why-is-burn-in-testing-important.png
+1462,What is functional testing in semiconductors?,basic,diagram,q1462-what-is-functional-testing-in-semiconductors.png
+1463,What is parametric testing?,medium,diagram,q1463-what-is-parametric-testing.png
+1464,What is reliability testing?,medium,diagram,q1464-what-is-reliability-testing.png
+1466,What is ESD testing in semiconductors?,advanced,diagram,q1466-what-is-esd-testing-in-semiconductors.png
+1467,What is latch-up testing?,advanced,diagram,q1467-what-is-latch-up-testing.png
+1468,What is ATE in semiconductor testing?,medium,diagram,q1468-what-is-ate-in-semiconductor-testing.png
+1478,Why are semiconductor packaging and testing critical in electronics industry?,advanced,diagram,q1478-why-are-semiconductor-packaging-and-testing-critical-in-electronics-in.png
+1488,What is NMOS transistor?,medium,illustration,q1488-what-is-nmos-transistor.png
+1489,What is PMOS transistor?,medium,illustration,q1489-what-is-pmos-transistor.png
+1490,How does CMOS logic work?,advanced,illustration,q1490-how-does-cmos-logic-work.png
+1492,What is CMOS inverter?,medium,illustration,q1492-what-is-cmos-inverter.png
+1498,What is layout design in VLSI?,medium,illustration,q1498-what-is-layout-design-in-vlsi.png
+1503,What is timing analysis in VLSI?,medium,illustration,q1503-what-is-timing-analysis-in-vlsi.png
+1521,Why are FPGAs used for prototyping?,advanced,diagram,q1521-why-are-fpgas-used-for-prototyping.png
+1525,What is FPGA parallel processing?,advanced,diagram,q1525-what-is-fpga-parallel-processing.png
+1529,What is timing closure in FPGA design?,advanced,illustration,q1529-what-is-timing-closure-in-fpga-design.png
+1530,What is FPGA debugging?,advanced,diagram,q1530-what-is-fpga-debugging.png
+1531,What is ASIC fabrication?,advanced,diagram,q1531-what-is-asic-fabrication.png
+1536,What are testing instruments?,basic,diagram,q1536-what-are-testing-instruments.png
+1537,Why are testing instruments important?,advanced,diagram,q1537-why-are-testing-instruments-important.png
+1538,What are common electronic testing instruments?,basic,illustration,q1538-what-are-common-electronic-testing-instruments.png
+1543,How is voltmeter connected in circuit?,advanced,illustration,q1543-how-is-voltmeter-connected-in-circuit.png
+1545,How is ammeter connected in circuit?,advanced,illustration,q1545-how-is-ammeter-connected-in-circuit.png
+1554,What is calibration?,basic,diagram,q1554-what-is-calibration.png
+1555,Why is calibration important?,basic,diagram,q1555-why-is-calibration-important.png
+1570,Why are testing instruments essential in electronics?,advanced,diagram,q1570-why-are-testing-instruments-essential-in-electronics.png
+1573,What is waveform?,basic,illustration,q1573-what-is-waveform.png
+1583,What is amplitude in waveform?,basic,illustration,q1583-what-is-amplitude-in-waveform.png
+1585,What is duty cycle?,basic,illustration,q1585-what-is-duty-cycle.png
+1597,Why is multimeter important in troubleshooting?,advanced,diagram,q1597-why-is-multimeter-important-in-troubleshooting.png
+1601,How do you measure DC voltage using multimeter?,basic,diagram,q1601-how-do-you-measure-dc-voltage-using-multimeter.png
+1602,How do you measure AC voltage?,basic,diagram,q1602-how-do-you-measure-ac-voltage.png
+1604,How do you measure current using multimeter?,basic,diagram,q1604-how-do-you-measure-current-using-multimeter.png
+1607,How do you measure resistance?,basic,diagram,q1607-how-do-you-measure-resistance.png
+1610,How do you identify open circuit using multimeter?,advanced,diagram,q1610-how-do-you-identify-open-circuit-using-multimeter.png
+1611,How do you identify short circuit using multimeter?,advanced,diagram,q1611-how-do-you-identify-short-circuit-using-multimeter.png
+1612,How do you test a fuse using multimeter?,advanced,diagram,q1612-how-do-you-test-a-fuse-using-multimeter.png
+1613,How do you test a resistor?,advanced,diagram,q1613-how-do-you-test-a-resistor.png
+1614,How do you identify faulty resistor?,advanced,diagram,q1614-how-do-you-identify-faulty-resistor.png
+1615,How do you test a diode using multimeter?,advanced,illustration,q1615-how-do-you-test-a-diode-using-multimeter.png
+1616,What is normal diode forward voltage?,basic,illustration,q1616-what-is-normal-diode-forward-voltage.png
+1617,How do you identify shorted diode?,advanced,diagram,q1617-how-do-you-identify-shorted-diode.png
+1618,How do you identify open diode?,advanced,diagram,q1618-how-do-you-identify-open-diode.png
+1619,How do you test transistor using multimeter?,advanced,illustration,q1619-how-do-you-test-transistor-using-multimeter.png
+1620,How do you identify faulty transistor?,advanced,diagram,q1620-how-do-you-identify-faulty-transistor.png
+1621,How do you test capacitor using multimeter?,advanced,diagram,q1621-how-do-you-test-capacitor-using-multimeter.png
+1623,How do you troubleshoot power supply using multimeter?,advanced,diagram,q1623-how-do-you-troubleshoot-power-supply-using-multimeter.png
+1624,How do you identify dead SMPS using multimeter?,advanced,diagram,q1624-how-do-you-identify-dead-smps-using-multimeter.png
+1626,Why is multimeter one of the most essential troubleshooting tools?,advanced,diagram,q1626-why-is-multimeter-one-of-the-most-essential-troubleshooting-tools.png
+1627,What is fault finding in electronics?,basic,diagram,q1627-what-is-fault-finding-in-electronics.png
+1628,Why is fault finding important?,advanced,diagram,q1628-why-is-fault-finding-important.png
+1629,What is troubleshooting?,basic,diagram,q1629-what-is-troubleshooting.png
+1630,What are the basic steps in troubleshooting?,basic,diagram,q1630-what-are-the-basic-steps-in-troubleshooting.png
+1631,Why is visual inspection important in repair work?,advanced,diagram,q1631-why-is-visual-inspection-important-in-repair-work.png
+1633,What is open circuit fault?,basic,illustration,q1633-what-is-open-circuit-fault.png
+1634,What is short circuit fault?,basic,illustration,q1634-what-is-short-circuit-fault.png
+1635,What are symptoms of short circuit?,medium,diagram,q1635-what-are-symptoms-of-short-circuit.png
+1636,What are symptoms of open circuit?,medium,diagram,q1636-what-are-symptoms-of-open-circuit.png
+1639,What are tools commonly used in electronics repair?,basic,diagram,q1639-what-are-tools-commonly-used-in-electronics-repair.png
+1640,What is continuity testing?,basic,diagram,q1640-what-is-continuity-testing.png
+1641,Why is continuity testing useful?,advanced,illustration,q1641-why-is-continuity-testing-useful.png
+1642,How do you troubleshoot a dead circuit?,advanced,diagram,q1642-how-do-you-troubleshoot-a-dead-circuit.png
+1644,What is signal tracing?,basic,diagram,q1644-what-is-signal-tracing.png
+1645,Why is power supply checked first during troubleshooting?,advanced,diagram,q1645-why-is-power-supply-checked-first-during-troubleshooting.png
+1646,How do you troubleshoot a blown fuse?,advanced,diagram,q1646-how-do-you-troubleshoot-a-blown-fuse.png
+1648,How do you identify faulty capacitor?,advanced,diagram,q1648-how-do-you-identify-faulty-capacitor.png
+1650,How do you identify faulty resistor?,advanced,diagram,q1650-how-do-you-identify-faulty-resistor.png
+1651,How do you test a diode during repair?,advanced,diagram,q1651-how-do-you-test-a-diode-during-repair.png
+1652,What are symptoms of faulty diode?,medium,illustration,q1652-what-are-symptoms-of-faulty-diode.png
+1653,How do you troubleshoot transistors?,advanced,diagram,q1653-how-do-you-troubleshoot-transistors.png
+1654,What are symptoms of faulty transistor?,medium,illustration,q1654-what-are-symptoms-of-faulty-transistor.png
+1655,How do you identify faulty MOSFET?,advanced,illustration,q1655-how-do-you-identify-faulty-mosfet.png
+1656,Why do MOSFETs commonly fail in SMPS?,advanced,illustration,q1656-why-do-mosfets-commonly-fail-in-smps.png
+1659,How do you repair PCB broken tracks?,advanced,illustration,q1659-how-do-you-repair-pcb-broken-tracks.png
+1660,What is reflow soldering during repair?,medium,diagram,q1660-what-is-reflow-soldering-during-repair.png
+1661,Why are ICs difficult to troubleshoot?,advanced,diagram,q1661-why-are-ics-difficult-to-troubleshoot.png
+1662,What is thermal testing in troubleshooting?,advanced,illustration,q1662-what-is-thermal-testing-in-troubleshooting.png
+1667,How do you troubleshoot communication circuits?,advanced,diagram,q1667-how-do-you-troubleshoot-communication-circuits.png
+1668,What causes microcontroller failure?,advanced,illustration,q1668-what-causes-microcontroller-failure.png
+1669,How do you troubleshoot a microcontroller board?,advanced,diagram,q1669-how-do-you-troubleshoot-a-microcontroller-board.png
+1672,How do you troubleshoot relay circuits?,advanced,illustration,q1672-how-do-you-troubleshoot-relay-circuits.png
+1674,How do you troubleshoot sensor circuits?,advanced,diagram,q1674-how-do-you-troubleshoot-sensor-circuits.png
+1675,What is calibration issue in electronics?,basic,diagram,q1675-what-is-calibration-issue-in-electronics.png
+1678,How do you troubleshoot battery-powered devices?,advanced,diagram,q1678-how-do-you-troubleshoot-battery-powered-devices.png
+1683,How do you troubleshoot overheating equipment?,advanced,diagram,q1683-how-do-you-troubleshoot-overheating-equipment.png
+1684,Why are heat sinks important in repair?,advanced,illustration,q1684-why-are-heat-sinks-important-in-repair.png
+1685,What is preventive troubleshooting?,basic,illustration,q1685-what-is-preventive-troubleshooting.png
+1686,What are common SMPS faults?,medium,diagram,q1686-what-are-common-smps-faults.png
+1692,What is reballing in electronics repair?,medium,diagram,q1692-what-is-reballing-in-electronics-repair.png
+1693,Why is ESD protection important during repair?,advanced,illustration,q1693-why-is-esd-protection-important-during-repair.png
+1694,What is safe troubleshooting practice?,basic,diagram,q1694-what-is-safe-troubleshooting-practice.png
+1695,Why is systematic troubleshooting important?,advanced,illustration,q1695-why-is-systematic-troubleshooting-important.png
+1696,What is root cause analysis?,medium,diagram,q1696-what-is-root-cause-analysis.png
+1698,What skills are important for electronics repair engineers?,medium,diagram,q1698-what-skills-are-important-for-electronics-repair-engineers.png
+1699,Why is practical troubleshooting experience important?,advanced,illustration,q1699-why-is-practical-troubleshooting-experience-important.png
+1700,Why are fault finding and repair techniques essential in electronics engineering?,advanced,diagram,q1700-why-are-fault-finding-and-repair-techniques-essential-in-electronics-e.png
+1738,What is automation troubleshooting?,basic,diagram,q1738-what-is-automation-troubleshooting.png
+1739,What are common troubleshooting tools in industries?,medium,diagram,q1739-what-are-common-troubleshooting-tools-in-industries.png
+1741,Your SMPS fuse blows immediately after power ON. What will you check first?,medium,diagram,q1741-your-smps-fuse-blows-immediately-after-power-on-what-will-you-check-fi.png
+1742,A MOSFET in inverter repeatedly fails after replacement. What could be the reason?,advanced,diagram,q1742-a-mosfet-in-inverter-repeatedly-fails-after-replacement-what-could-be.png
+1743,A PCB has no output voltage. How will you troubleshoot?,advanced,diagram,q1743-a-pcb-has-no-output-voltage-how-will-you-troubleshoot.png
+1744,A microcontroller board is dead. What are the possible causes?,medium,diagram,q1744-a-microcontroller-board-is-dead-what-are-the-possible-causes.png
+1745,"During troubleshooting, how do you identify short circuit quickly?",advanced,illustration,q1745-during-troubleshooting-how-do-you-identify-short-circuit-quickly.png
+1746,A capacitor looks normal physically but circuit is unstable. What could be wrong?,advanced,illustration,q1746-a-capacitor-looks-normal-physically-but-circuit-is-unstable-what-could.png
+1750,How do you troubleshoot communication failure in CAN bus?,advanced,illustration,q1750-how-do-you-troubleshoot-communication-failure-in-can-bus.png
+1755,How do you identify faulty diode in circuit?,advanced,illustration,q1755-how-do-you-identify-faulty-diode-in-circuit.png
+1759,How do you troubleshoot dead LED TV power supply?,advanced,diagram,q1759-how-do-you-troubleshoot-dead-led-tv-power-supply.png
+1760,What causes repeated fuse blowing in electronic circuits?,advanced,illustration,q1760-what-causes-repeated-fuse-blowing-in-electronic-circuits.png
+1761,A transformer produces humming sound and overheating. What could be wrong?,advanced,illustration,q1761-a-transformer-produces-humming-sound-and-overheating-what-could-be-wro.png
+1762,"During PCB repair, why should you avoid excessive soldering heat?",advanced,illustration,q1762-during-pcb-repair-why-should-you-avoid-excessive-soldering-heat.png
+1763,How do you troubleshoot no display issue in embedded systems?,advanced,diagram,q1763-how-do-you-troubleshoot-no-display-issue-in-embedded-systems.png
+1764,What is the safest way to troubleshoot live circuits?,basic,illustration,q1764-what-is-the-safest-way-to-troubleshoot-live-circuits.png
+1767,How do you identify faulty MOSFET in inverter?,advanced,illustration,q1767-how-do-you-identify-faulty-mosfet-in-inverter.png
+1769,A PCB track is burnt. What usually causes this?,medium,illustration,q1769-a-pcb-track-is-burnt-what-usually-causes-this.png
+1772,Why is oscilloscope important during troubleshooting?,advanced,illustration,q1772-why-is-oscilloscope-important-during-troubleshooting.png
+1773,A microcontroller resets randomly. What are possible reasons?,advanced,illustration,q1773-a-microcontroller-resets-randomly-what-are-possible-reasons.png
+1775,"During SMT repair, why is hot air station preferred?",advanced,diagram,q1775-during-smt-repair-why-is-hot-air-station-preferred.png
+1776,How do you troubleshoot industrial sensors quickly?,advanced,diagram,q1776-how-do-you-troubleshoot-industrial-sensors-quickly.png
+1779,A PCB works for few minutes then stops. What could be the reason?,advanced,illustration,q1779-a-pcb-works-for-few-minutes-then-stops-what-could-be-the-reason.png
+1780,Why should engineers follow systematic troubleshooting?,advanced,diagram,q1780-why-should-engineers-follow-systematic-troubleshooting.png
+1782,A power MOSFET becomes hot without load. What could be wrong?,advanced,illustration,q1782-a-power-mosfet-becomes-hot-without-load-what-could-be-wrong.png
+1783,How do you troubleshoot a dead motherboard?,advanced,diagram,q1783-how-do-you-troubleshoot-a-dead-motherboard.png
+1784,Why is ESR meter useful in repair work?,advanced,illustration,q1784-why-is-esr-meter-useful-in-repair-work.png
+1791,How do you troubleshoot no charging issue in lithium battery charger?,advanced,diagram,q1791-how-do-you-troubleshoot-no-charging-issue-in-lithium-battery-charger.png
+1796,How do you troubleshoot overheating IGBT in inverter?,advanced,diagram,q1796-how-do-you-troubleshoot-overheating-igbt-in-inverter.png
+1800,What causes repeated PCB component failure?,advanced,diagram,q1800-what-causes-repeated-pcb-component-failure.png
+1801,Why is root cause analysis important after repair?,advanced,diagram,q1801-why-is-root-cause-analysis-important-after-repair.png
+1806,How do you troubleshoot a dead industrial control panel?,advanced,diagram,q1806-how-do-you-troubleshoot-a-dead-industrial-control-panel.png
+1807,Why is firmware backup important before repair?,advanced,diagram,q1807-why-is-firmware-backup-important-before-repair.png
+1810,How do oxidized connectors affect circuits?,advanced,illustration,q1810-how-do-oxidized-connectors-affect-circuits.png
+1811,What causes noise in analog circuits?,advanced,diagram,q1811-what-causes-noise-in-analog-circuits.png
+1816,What is the biggest mistake during troubleshooting?,basic,illustration,q1816-what-is-the-biggest-mistake-during-troubleshooting.png
+1817,Why should engineers understand circuit operation before repair?,advanced,diagram,q1817-why-should-engineers-understand-circuit-operation-before-repair.png
+1820,Why are practical troubleshooting skills highly valued in technical interviews?,advanced,diagram,q1820-why-are-practical-troubleshooting-skills-highly-valued-in-technical-in.png
+1822,A transformer output voltage is low. What checks will you perform?,advanced,diagram,q1822-a-transformer-output-voltage-is-low-what-checks-will-you-perform.png
+1824,How do you identify dry solder joints on PCB?,advanced,diagram,q1824-how-do-you-identify-dry-solder-joints-on-pcb.png
+1825,A laptop motherboard shows short circuit on power rail. What is the first step?,advanced,diagram,q1825-a-laptop-motherboard-shows-short-circuit-on-power-rail-what-is-the-fir.png
+1827,A microcontroller crystal oscillator is not working. What could cause this?,advanced,illustration,q1827-a-microcontroller-crystal-oscillator-is-not-working-what-could-cause-t.png
+1829,How do you troubleshoot noisy audio circuits?,advanced,diagram,q1829-how-do-you-troubleshoot-noisy-audio-circuits.png
+1831,Why are pull-down resistors used in digital circuits?,advanced,illustration,q1831-why-are-pull-down-resistors-used-in-digital-circuits.png
+1832,What happens if grounding is poor in analog circuits?,medium,diagram,q1832-what-happens-if-grounding-is-poor-in-analog-circuits.png
+1833,How do you troubleshoot communication timeout errors?,advanced,diagram,q1833-how-do-you-troubleshoot-communication-timeout-errors.png
+1834,What causes overheating in SMPS transformers?,advanced,illustration,q1834-what-causes-overheating-in-smps-transformers.png
+1835,Why is thermal paste used with processors and power devices?,advanced,illustration,q1835-why-is-thermal-paste-used-with-processors-and-power-devices.png
+1837,How do you identify bad grounding practically?,advanced,diagram,q1837-how-do-you-identify-bad-grounding-practically.png
+1839,What causes PCB carbonization after short circuit?,advanced,illustration,q1839-what-causes-pcb-carbonization-after-short-circuit.png
+1840,Why is PCB cleaning important after soldering?,advanced,illustration,q1840-why-is-pcb-cleaning-important-after-soldering.png
+1841,How do you troubleshoot dead USB port?,advanced,diagram,q1841-how-do-you-troubleshoot-dead-usb-port.png
+1845,How do you troubleshoot inverter output distortion?,advanced,diagram,q1845-how-do-you-troubleshoot-inverter-output-distortion.png
+1846,What is latch-up problem in CMOS ICs?,advanced,diagram,q1846-what-is-latch-up-problem-in-cmos-ics.png
+1847,How do you protect electronics from voltage spikes?,advanced,illustration,q1847-how-do-you-protect-electronics-from-voltage-spikes.png
+1849,Why are isolation transformers used during repair?,advanced,illustration,q1849-why-are-isolation-transformers-used-during-repair.png
+1851,Why is airflow important in control panels?,advanced,diagram,q1851-why-is-airflow-important-in-control-panels.png
+1853,How do you identify weak batteries practically?,advanced,illustration,q1853-how-do-you-identify-weak-batteries-practically.png
+1856,How do you troubleshoot overheating PCB tracks?,advanced,illustration,q1856-how-do-you-troubleshoot-overheating-pcb-tracks.png
+1857,What causes random rebooting in embedded systems?,advanced,diagram,q1857-what-causes-random-rebooting-in-embedded-systems.png
+1859,How do you identify fake or poor-quality electronic components?,advanced,illustration,q1859-how-do-you-identify-fake-or-poor-quality-electronic-components.png
+1860,Why are practical troubleshooting skills more important than theoretical knowledge alone?,advanced,illustration,q1860-why-are-practical-troubleshooting-skills-more-important-than-theoretic.png
